@@ -1,0 +1,49 @@
+# The Open European BIPV Failure & Replacement Index (2026 Edition)
+# Author: Dr Martin Stephen | Tabernair UG (haftungsbeschränkt), Erlangen, Germany | https://www.tabernair.com/bipv-index
+# PRE-TEST HONESTY DISCLAIMER: Open nondimensional pre-test modelling (1D coupled physics, T_amb = 25.0 C STC reference, c-Si gamma = -0.38%/K), not physical test data. Tabernair UG has no physical build and no physical test results yet.
+# PARAMETRIC INPUT ASSUMPTIONS (ASSUMPTION): peak_poa_G_Wm2 (740-920 W/m2), 7-to-10-year PV SKU turnover, and 30-to-50-year commercial envelope horizons are ILLUSTRATIVE PARAMETRIC ASSUMPTIONS (NOT EMPIRICAL FIELD DATA).
+# Reference Building Height H (m): 22 | Modes: Sealed (Psi_v=0.12), Open Chimney (Psi_v=0.95), Compartmentalised DIN 18516-1 VHF (Psi_v=0.62)
+# HEIGHT STEP NOTE (added for version 1.3, 25 December 2026): t1_m and t2_m are the height steps used in the Index for each country.
+# The Index marks the height step used for each country in the table; in several countries facade fire requirements already apply below that step.
+# t1_m is not the first statutory facade fire trigger. Germany: rules start above 7 m (building class 4), 13 m is the class 4/5 boundary. Austria: 11 m is the class 4/5 boundary.
+# Sweden: no statutory metre threshold; BFS 2024:7 as amended by BFS 2025:10 sets the rules by storeys (the statutory_code and active_statutory_regime labels for Stockholm now name BFS 2024:7 / 2025:10).
+# United Kingdom: the residential external-surface step applies to buildings more than 11 m high. France: 28 m is the high-rise (IGH) threshold for non-residential buildings only; residential buildings are IGH only above 50 m.
+# Netherlands and Belgium: facade requirements already apply below 13 m and 10 m. Italy: the class also depends on occupancy and risk profile. Switzerland: role of 11 m as a first requirement unverified.
+# See the correction note in the Zenodo record description for the clause references.
+city,country,statutory_code,peak_poa_G_Wm2,t1_m,t2_m,height_H_m,active_statutory_regime,architecture_mode,psi_v,t_sealed_C,t_cell_C,delta_T_vs_sealed_C,yield_delta_vs_sealed_pct,yield_delta_vs_vhf_pct,stack_Ra_H,operating_zone,asset_status,replaceability_state
+Munich,DE,DE MBO / BayBO,850,13,22,22,MBO GK 5 (13-22 m),Sealed / Under-Ventilated,0.12,75.00,64.82,-10.17,4.77,-6.57,N/A,thermal,LOCK-IN,lockin
+Frankfurt,DE,DE MBO / HBO,900,13,22,22,MBO GK 5 (13-22 m),Sealed / Under-Ventilated,0.12,77.94,67.17,-10.77,5.12,-7.00,N/A,thermal,LOCK-IN,lockin
+Berlin,DE,DE MBO / BauO Bln,810,13,22,22,MBO GK 5 (13-22 m),Sealed / Under-Ventilated,0.12,72.64,62.95,-9.69,4.50,-6.23,N/A,thermal,LOCK-IN,lockin
+Hamburg,DE,DE MBO / HBauO,770,13,22,22,MBO GK 5 (13-22 m),Sealed / Under-Ventilated,0.12,70.29,61.08,-9.21,4.23,-5.90,N/A,thermal,LOCK-IN,lockin
+Zurich,CH,CH VKF BSV 2015,820,11,30,22,VKF Mittlere Hoehe (11-30 m),Sealed / Under-Ventilated,0.12,73.23,63.42,-9.81,4.57,-6.32,N/A,thermal,LOCK-IN,lockin
+Vienna,AT,AT OIB RL 2,840,11,22,22,OIB GK 5 (11-22 m),Sealed / Under-Ventilated,0.12,74.41,64.36,-10.05,4.70,-6.49,N/A,thermal,LOCK-IN,lockin
+Stockholm,SE,SE BFS 2024:7 / 2025:10,740,8,24,22,SE Index step 8 to 24 m (rules by storeys),Sealed / Under-Ventilated,0.12,68.53,59.67,-8.86,4.03,-5.65,N/A,thermal,LOCK-IN,lockin
+London,UK,UK ADB / BSA 2022,760,11,18,22,UK BSA Higher-Risk (>=18 m),Sealed / Under-Ventilated,0.12,69.70,60.61,-9.10,4.16,-5.82,N/A,thermal,LOCK-IN,lockin
+Paris,FR,FR CCH / IGH,860,28,50,22,FR at or below 28 m (residential IGH only >50 m),Sealed / Under-Ventilated,0.12,75.59,65.29,-10.29,4.84,-6.66,N/A,thermal,LOCK-IN,lockin
+Amsterdam,NL,NL Bbl / EN 13501-1,780,13,70,22,NL Bbl class B for the part of the exterior above 13 m (stricter step),Sealed / Under-Ventilated,0.12,70.88,61.55,-9.33,4.30,-5.98,N/A,thermal,LOCK-IN,lockin
+Milan,IT,IT RTV V.13,920,12,24,22,IT RTV V.13 (12-24 m),Sealed / Under-Ventilated,0.12,79.11,68.10,-11.01,5.27,-7.17,N/A,thermal,LOCK-IN,lockin
+Brussels,BE,BE KB Basisnormen,790,10,25,22,BE KB Medium (10-25 m),Sealed / Under-Ventilated,0.12,71.47,62.01,-9.45,4.36,-6.07,N/A,thermal,LOCK-IN,lockin
+Munich,DE,DE MBO / BayBO,850,13,22,22,MBO GK 5 (13-22 m),Open Chimney Gap,0.95,75.00,46.95,-28.05,13.16,0.90,1.0e13,plume,HOLD,hold
+Frankfurt,DE,DE MBO / HBO,900,13,22,22,MBO GK 5 (13-22 m),Open Chimney Gap,0.95,77.94,48.24,-29.70,14.13,0.96,1.1e13,plume,HOLD,hold
+Berlin,DE,DE MBO / BauO Bln,810,13,22,22,MBO GK 5 (13-22 m),Open Chimney Gap,0.95,72.64,45.91,-26.73,12.40,0.86,9.8e12,plume,HOLD,hold
+Hamburg,DE,DE MBO / HBauO,770,13,22,22,MBO GK 5 (13-22 m),Open Chimney Gap,0.95,70.29,44.88,-25.41,11.66,0.81,9.3e12,plume,HOLD,hold
+Zurich,CH,CH VKF BSV 2015,820,11,30,22,VKF Mittlere Hoehe (11-30 m),Open Chimney Gap,0.95,73.23,46.17,-27.06,12.59,0.87,9.9e12,plume,HOLD,hold
+Vienna,AT,AT OIB RL 2,840,11,22,22,OIB GK 5 (11-22 m),Open Chimney Gap,0.95,74.41,46.69,-27.72,12.97,0.89,1.0e13,plume,HOLD,hold
+Stockholm,SE,SE BFS 2024:7 / 2025:10,740,8,24,22,SE Index step 8 to 24 m (rules by storeys),Open Chimney Gap,0.95,68.53,44.11,-24.42,11.12,0.78,8.9e12,plume,HOLD,hold
+London,UK,UK ADB / BSA 2022,760,11,18,22,UK BSA Higher-Risk (>=18 m),Open Chimney Gap,0.95,69.70,44.62,-25.08,11.48,0.80,9.1e12,plume,HOLD,hold
+Paris,FR,FR CCH / IGH,860,28,50,22,FR at or below 28 m (residential IGH only >50 m),Open Chimney Gap,0.95,75.59,47.21,-28.38,13.35,0.92,1.0e13,coupled,PASS,protected
+Amsterdam,NL,NL Bbl / EN 13501-1,780,13,70,22,NL Bbl class B for the part of the exterior above 13 m (stricter step),Open Chimney Gap,0.95,70.88,45.14,-25.74,11.85,0.82,9.4e12,plume,HOLD,hold
+Milan,IT,IT RTV V.13,920,12,24,22,IT RTV V.13 (12-24 m),Open Chimney Gap,0.95,79.11,48.75,-30.36,14.52,0.99,1.1e13,plume,HOLD,hold
+Brussels,BE,BE KB Basisnormen,790,10,25,22,BE KB Medium (10-25 m),Open Chimney Gap,0.95,71.47,45.40,-26.07,12.03,0.84,9.5e12,plume,HOLD,hold
+Munich,DE,DE MBO / BayBO,850,13,22,22,MBO GK 5 (13-22 m),Compartmentalised DIN 18516-1 VHF,0.62,75.00,49.11,-25.89,12.14,0.00,1.1e13,coupled,PASS,protected
+Frankfurt,DE,DE MBO / HBO,900,13,22,22,MBO GK 5 (13-22 m),Compartmentalised DIN 18516-1 VHF,0.62,77.94,50.53,-27.41,13.04,0.00,1.2e13,coupled,PASS,protected
+Berlin,DE,DE MBO / BauO Bln,810,13,22,22,MBO GK 5 (13-22 m),Compartmentalised DIN 18516-1 VHF,0.62,72.64,47.98,-24.67,11.45,0.00,1.1e13,coupled,PASS,protected
+Hamburg,DE,DE MBO / HBauO,770,13,22,22,MBO GK 5 (13-22 m),Compartmentalised DIN 18516-1 VHF,0.62,70.29,46.84,-23.45,10.76,0.00,1.0e13,coupled,PASS,protected
+Zurich,CH,CH VKF BSV 2015,820,11,30,22,VKF Mittlere Hoehe (11-30 m),Compartmentalised DIN 18516-1 VHF,0.62,73.23,48.26,-24.97,11.62,0.00,1.1e13,coupled,PASS,protected
+Vienna,AT,AT OIB RL 2,840,11,22,22,OIB GK 5 (11-22 m),Compartmentalised DIN 18516-1 VHF,0.62,74.41,48.83,-25.58,11.97,0.00,1.1e13,coupled,PASS,protected
+Stockholm,SE,SE BFS 2024:7 / 2025:10,740,8,24,22,SE Index step 8 to 24 m (rules by storeys),Compartmentalised DIN 18516-1 VHF,0.62,68.53,45.99,-22.54,10.26,0.00,9.8e12,coupled,PASS,protected
+London,UK,UK ADB / BSA 2022,760,11,18,22,UK BSA Higher-Risk (>=18 m),Compartmentalised DIN 18516-1 VHF,0.62,69.70,46.56,-23.15,10.60,0.00,1.0e13,coupled,PASS,protected
+Paris,FR,FR CCH / IGH,860,28,50,22,FR at or below 28 m (residential IGH only >50 m),Compartmentalised DIN 18516-1 VHF,0.62,75.59,49.39,-26.19,12.32,0.00,1.1e13,coupled,PASS,protected
+Amsterdam,NL,NL Bbl / EN 13501-1,780,13,70,22,NL Bbl class B for the part of the exterior above 13 m (stricter step),Compartmentalised DIN 18516-1 VHF,0.62,70.88,47.13,-23.75,10.93,0.00,1.0e13,coupled,PASS,protected
+Milan,IT,IT RTV V.13,920,12,24,22,IT RTV V.13 (12-24 m),Compartmentalised DIN 18516-1 VHF,0.62,79.11,51.10,-28.02,13.40,0.00,1.2e13,coupled,PASS,protected
+Brussels,BE,BE KB Basisnormen,790,10,25,22,BE KB Medium (10-25 m),Compartmentalised DIN 18516-1 VHF,0.62,71.47,47.41,-24.06,11.10,0.00,1.0e13,coupled,PASS,protected

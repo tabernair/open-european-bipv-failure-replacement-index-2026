@@ -1,0 +1,1675 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>European BIPV Failure &amp; Replacement Index 2026 | Tabernair</title>
+<meta name="description" content="12-city European BIPV facade benchmark across 9 national fire regimes: thermal yield, height steps used in the Index, and 30-50 yr replacement risk. Pre-test modelling.">
+<meta name="author" content="Dr Martin Stephen">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.tabernair.com/bipv-index">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tabernair">
+<meta property="og:locale" content="en_GB">
+<meta property="og:url" content="https://www.tabernair.com/bipv-index">
+<meta property="og:title" content="The Open European BIPV Failure &amp; Replacement Index (2026 Edition)">
+<meta property="og:description" content="Compare 12 European commercial facade markets across 9 statutory fire regimes on thermal yield tax, plume-spread governance, and 30-to-50-year PV bay replaceability. Open pre-test modelling, not physical test data.">
+<meta property="og:image" content="https://www.tabernair.com/bipv-index/bipv_index_plate_1600x1000.png">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="1000">
+<meta property="og:image:alt" content="Tabernair PLATE 04 Open European BIPV Failure and Replacement Index 2026 Edition">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Open European BIPV Failure &amp; Replacement Index (2026 Edition)">
+<meta name="twitter:description" content="12 European markets across 9 national statutory fire regimes: thermal yield tax, height steps used in the Index, and 30-to-50-year replacement exposure. Open pre-test modelling by Dr Martin Stephen.">
+<meta name="twitter:image" content="https://www.tabernair.com/bipv-index/bipv_index_plate_1600x1000.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":"https://www.tabernair.com/#organization","name":"Tabernair UG (haftungsbeschränkt)","url":"https://www.tabernair.com/","email":"martin_stephen79@tabernair.com","address":{"@type":"PostalAddress","addressLocality":"Erlangen","addressCountry":"DE"}},
+{"@type":"Person","@id":"https://www.tabernair.com/#martin-stephen","name":"Dr Martin Stephen","jobTitle":"Founder","worksFor":{"@id":"https://www.tabernair.com/#organization"}},
+{"@type":"Dataset","@id":"https://www.tabernair.com/bipv-index#dataset","name":"The Open European BIPV Failure & Replacement Index (2026 Edition)","url":"https://www.tabernair.com/bipv-index","version":"2026.1","license":"https://creativecommons.org/licenses/by/4.0/","inLanguage":"en","isAccessibleForFree":true,"description":"Open nondimensional pre-test coupled-physics benchmark comparing 12 European commercial facade markets across 9 national statutory fire regimes on thermal yield tax, height steps used in the Index, and 30-to-50-year PV module replacement risk. Illustrative pre-test modelling only, not physical test data; Tabernair UG has no physical build and no physical test results yet.","creator":{"@id":"https://www.tabernair.com/#martin-stephen"},"publisher":{"@id":"https://www.tabernair.com/#organization"},"spatialCoverage":"Europe","variableMeasured":["Operating Cell Temperature (C)","Thermal Yield Delta vs Sealed (%)","Height Steps Used in the Index (m)","Stack Rayleigh Number (Ra_H)","30-to-50-Year PV SKU Replacement Exposure"]},
+{"@type":"WebApplication","@id":"https://www.tabernair.com/bipv-index#app","name":"The Open European BIPV Failure & Replacement Index (2026 Edition)","url":"https://www.tabernair.com/bipv-index","applicationCategory":"EngineeringApplication","operatingSystem":"Any (web browser)","inLanguage":"en","isAccessibleForFree":true,"image":"https://www.tabernair.com/bipv-index/bipv_index_plate_1600x1000.png","description":"Interactive coupled-physics European BIPV facade benchmark with CSV dataset and 1600x1000 architectural PNG plate export. Open pre-test modelling, not physical test data.","author":{"@id":"https://www.tabernair.com/#martin-stephen"},"publisher":{"@id":"https://www.tabernair.com/#organization"},"offers":[{"@type":"Offer","name":"Open European BIPV Index (interactive benchmark), free and open under CC BY 4.0"},{"@type":"Offer","name":"Paid B2B consulting (§ 14 BGB), fixed-fee scope on direct request","url":"https://cal.com/martinstephen79/30min","seller":{"@id":"https://www.tabernair.com/#organization"}}]},
+{"@type":"FAQPage","@id":"https://www.tabernair.com/bipv-index#faq","mainEntity":[
+{"@type":"Question","name":"Does the Open European BIPV Failure & Replacement Index report physical fire or thermal test data?","acceptedAnswer":{"@type":"Answer","text":"No. The index reports open nondimensional pre-test coupled-physics modelling using the Tabernair 1D facade energy and buoyancy formulation (T_amb = 25.0 C STC reference, c-Si gamma = -0.38%/K). Tabernair UG (haftungsbeschränkt) has no physical build and no physical test results yet."}},
+{"@type":"Question","name":"How does the Index record facade fire-code height steps across the 12 European markets?","acceptedAnswer":{"@type":"Answer","text":"The Index marks the height step used for each country in the table; in several countries facade fire requirements already apply below that step. The height steps used in the Index (t1 / t2) are: Germany 13 m and 22 m (13 m is the building class 4/5 boundary; the exterior-wall requirements for rear-ventilated cladding start above 7 m, building class 4); Switzerland 11 m and 30 m; Austria 11 m and 22 m (11 m is the building class 4/5 boundary); Sweden 8 m and 24 m (Index values only: the Swedish rules in BFS 2024:7 as amended by BFS 2025:10 are set by storeys, not by metres); United Kingdom 11 m and 18 m (the residential external-surface step applies to buildings more than 11 m high); France 28 m and 50 m (28 m is the high-rise threshold for non-residential buildings only; residential buildings are high-rise only above 50 m); Netherlands 13 m and 70 m (13 m is a stricter class B step); Italy 12 m and 24 m (the class also depends on occupancy and risk profile); Belgium 10 m and 25 m (facade classes also apply to low buildings below 10 m)."}},
+{"@type":"Question","name":"Why does 7-to-10-year PV module SKU turnover create stranded-asset exposure on commercial facades?","acceptedAnswer":{"@type":"Answer","text":"A commercial building envelope is designed for a 30-to-50-year service life, whereas individual PV module SKUs turn over every 7 to 10 years (3 to 5 turnover cycles). Sealed or proprietary single-vendor facade laminates expose asset owners to single-vendor lock-in, whereas compartmentalised DIN 18516-1 VHF bays designed to accept third-party IEC 61215 and IEC 61730-qualified PV modules preserve multi-manufacturer replaceability."}}
+]}
+]}
+</script>
+<style>
+  :root {
+    --bg: #0A0D12;
+    --surface: #10151E;
+    --surface-2: #151C28;
+    --border: #1F2836;
+    --border-hi: #2D394C;
+    --text: #E8EDF4;
+    --muted: #9AA6B8;
+    --dim: #6C788B;
+    --brass: #C5A059;
+    --brass-bg: rgba(197, 160, 89, 0.12);
+    --cyan: #4CB8D4;
+    --cyan-bg: rgba(76, 184, 212, 0.12);
+    --ember: #E05A47;
+    --ember-bg: rgba(224, 90, 71, 0.14);
+    --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--sans);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  a { color: var(--brass); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  /* Top Navigation & Conversion Bar */
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(10, 13, 18, 0.94);
+    border-bottom: 1px solid var(--border);
+    backdrop-filter: blur(8px);
+  }
+  .topbar-inner {
+    max-width: 1380px;
+    margin: 0 auto;
+    padding: 10px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .brand-group {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .brand-mark {
+    display: flex;
+    gap: 3px;
+    align-items: stretch;
+    height: 22px;
+  }
+  .brand-mark span {
+    display: block;
+    border-radius: 1px;
+  }
+  .bm-pv { width: 4px; background: var(--brass); }
+  .bm-gap { width: 5px; background: rgba(76, 184, 212, 0.35); border: 1px solid var(--cyan); }
+  .bm-ins { width: 4px; background: #4A5568; }
+  .bm-wall { width: 5px; background: #8B96A8; }
+  .brand-title {
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    color: var(--text);
+    font-weight: 700;
+    text-transform: uppercase;
+  }
+  .nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 14px;
+    font-size: 12px;
+    font-family: var(--mono);
+  }
+  .nav-links a {
+    color: var(--muted);
+    letter-spacing: 0.04em;
+  }
+  .nav-links a:hover, .nav-links a.active {
+    color: var(--brass);
+    text-decoration: none;
+  }
+  .cta-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 8px 14px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    cursor: pointer;
+    border: 1px solid transparent;
+    transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .btn:hover { text-decoration: none; }
+  .btn-brass {
+    background: var(--brass);
+    color: #0A0D12;
+    border-color: var(--brass);
+  }
+  .btn-brass:hover {
+    background: #D6B26B;
+    border-color: #D6B26B;
+  }
+  .btn-outline {
+    background: transparent;
+    color: var(--text);
+    border-color: var(--border-hi);
+  }
+  .btn-outline:hover {
+    border-color: var(--brass);
+    color: var(--brass);
+  }
+  .btn-cyan {
+    background: var(--cyan-bg);
+    color: var(--cyan);
+    border-color: rgba(76, 184, 212, 0.45);
+  }
+  .btn-cyan:hover {
+    background: rgba(76, 184, 212, 0.22);
+  }
+
+  /* Main Page Container */
+  .page {
+    max-width: 1380px;
+    margin: 0 auto;
+    padding: 24px 20px 56px;
+  }
+
+  /* Hero Header */
+  .hero {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 18px;
+    margin-bottom: 18px;
+  }
+  .hero-left {
+    max-width: 860px;
+  }
+  .eyebrow {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--brass);
+    margin-bottom: 6px;
+  }
+  h1 {
+    margin: 0 0 8px 0;
+    font-size: clamp(22px, 3vw, 32px);
+    line-height: 1.18;
+    letter-spacing: -0.015em;
+    color: var(--text);
+  }
+  .hero-sub {
+    margin: 0;
+    font-size: 14px;
+    color: var(--muted);
+    max-width: 780px;
+  }
+  .plate-stamp {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    color: var(--brass);
+    border: 1px solid rgba(197, 160, 89, 0.55);
+    background: var(--brass-bg);
+    padding: 7px 12px;
+    border-radius: 3px;
+    white-space: nowrap;
+  }
+
+  /* Honesty Banner */
+  .honesty-banner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    background: var(--surface);
+    border: 1px solid var(--border-hi);
+    border-left: 3px solid var(--brass);
+    padding: 11px 14px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    font-size: 12.5px;
+    color: var(--muted);
+  }
+  .honesty-banner strong {
+    color: var(--brass);
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-right: 6px;
+  }
+
+  /* Controls Panel */
+  .controls-grid {
+    display: grid;
+    grid-template-columns: 1.25fr 1.25fr 0.9fr;
+    gap: 14px;
+    margin-bottom: 18px;
+  }
+  .ctrl-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 14px 16px;
+  }
+  .ctrl-label {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--brass);
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+  }
+  .ctrl-val {
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 700;
+  }
+  .preset-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 10px;
+  }
+  .preset-btn, .mode-btn {
+    background: var(--surface-2);
+    color: var(--muted);
+    border: 1px solid var(--border-hi);
+    border-radius: 4px;
+    padding: 6px 10px;
+    font-family: var(--mono);
+    font-size: 11.5px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .preset-btn:hover, .mode-btn:hover {
+    border-color: var(--brass);
+    color: var(--text);
+  }
+  .preset-btn.active {
+    background: var(--brass);
+    color: #0A0D12;
+    border-color: var(--brass);
+    font-weight: 700;
+  }
+  .mode-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .mode-btn {
+    text-align: left;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 10px;
+  }
+  .mode-btn.active {
+    background: var(--cyan-bg);
+    color: var(--cyan);
+    border-color: var(--cyan);
+    font-weight: 700;
+  }
+  .mode-btn.active.mode-ember {
+    background: var(--ember-bg);
+    color: var(--ember);
+    border-color: var(--ember);
+  }
+  input[type="range"] {
+    width: 100%;
+    accent-color: var(--brass);
+    cursor: pointer;
+  }
+  .range-ticks {
+    display: flex;
+    justify-content: space-between;
+    font-family: var(--mono);
+    font-size: 10.5px;
+    color: var(--dim);
+    margin-top: 4px;
+  }
+  .export-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .toast-msg {
+    font-family: var(--mono);
+    font-size: 11px;
+    min-height: 16px;
+    color: var(--muted);
+  }
+  .toast-msg.ok { color: var(--cyan); }
+  .toast-msg.err { color: var(--ember); }
+
+  /* KPI Strip */
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-bottom: 18px;
+  }
+  .kpi-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-top: 2px solid var(--brass);
+    border-radius: 6px;
+    padding: 13px 15px;
+  }
+  .kpi-card.cyan { border-top-color: var(--cyan); }
+  .kpi-card.ember { border-top-color: var(--ember); }
+  .kpi-label {
+    font-family: var(--mono);
+    font-size: 10.5px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 5px;
+  }
+  .kpi-val {
+    font-family: var(--mono);
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--text);
+    line-height: 1.15;
+  }
+  .kpi-card.cyan .kpi-val { color: var(--cyan); }
+  .kpi-card.ember .kpi-val { color: var(--ember); }
+  .kpi-sub {
+    font-size: 11.5px;
+    color: var(--muted);
+    margin-top: 4px;
+  }
+
+  /* Plate Section */
+  .plate-wrap {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 12px;
+    margin-bottom: 22px;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  .plate-wrap svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: #0A0D12;
+    border-radius: 4px;
+  }
+
+  /* Benchmark Table */
+  .section-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 26px 0 12px;
+  }
+  .section-head h2 {
+    margin: 0;
+    font-size: 18px;
+    color: var(--text);
+    letter-spacing: -0.01em;
+  }
+  .section-hint {
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--muted);
+  }
+  .table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    margin-bottom: 24px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 920px;
+    font-size: 12.5px;
+  }
+  thead th {
+    background: var(--surface-2);
+    color: var(--brass);
+    font-family: var(--mono);
+    font-size: 10.5px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    text-align: left;
+    padding: 10px 10px;
+    border-bottom: 1px solid var(--border-hi);
+    cursor: pointer;
+    user-select: none;
+    white-space: nowrap;
+  }
+  thead th:hover { color: var(--text); }
+  tbody td {
+    padding: 9px 10px;
+    border-bottom: 1px solid var(--border);
+    color: var(--text);
+    vertical-align: middle;
+  }
+  tbody tr:last-child td { border-bottom: none; }
+  tbody tr:hover { background: rgba(197, 160, 89, 0.05); }
+  .mono { font-family: var(--mono); }
+  .num { font-family: var(--mono); text-align: right; white-space: nowrap; }
+  .badge {
+    display: inline-block;
+    padding: 2px 7px;
+    border-radius: 3px;
+    font-family: var(--mono);
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    white-space: nowrap;
+  }
+  .badge-pass {
+    background: var(--cyan-bg);
+    color: var(--cyan);
+    border: 1px solid rgba(76, 184, 212, 0.45);
+  }
+  .badge-hold, .badge-lockin {
+    background: var(--ember-bg);
+    color: var(--ember);
+    border: 1px solid rgba(224, 90, 71, 0.5);
+  }
+  .badge-brass {
+    background: var(--brass-bg);
+    color: var(--brass);
+    border: 1px solid rgba(197, 160, 89, 0.45);
+  }
+
+  /* 3 Failure Mode Cards */
+  .pillars-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    margin-bottom: 24px;
+  }
+  .pillar-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 16px;
+  }
+  .pillar-kicker {
+    font-family: var(--mono);
+    font-size: 10.5px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--brass);
+    margin-bottom: 6px;
+  }
+  .pillar-card h3 {
+    margin: 0 0 8px 0;
+    font-size: 15px;
+    color: var(--text);
+  }
+  .pillar-card p {
+    margin: 0;
+    font-size: 13px;
+    color: var(--muted);
+  }
+
+  /* Conversion & Citation Panel */
+  .funnel-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 16px;
+    margin-bottom: 28px;
+  }
+  .funnel-card {
+    background: var(--surface);
+    border: 1px solid var(--border-hi);
+    border-radius: 6px;
+    padding: 18px;
+  }
+  .funnel-card h3 {
+    margin: 0 0 8px 0;
+    font-size: 16px;
+    color: var(--text);
+  }
+  .funnel-card p {
+    margin: 0 0 12px 0;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .offer-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 12px;
+  }
+  .cite-box {
+    background: #0A0D12;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 10px 12px;
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--muted);
+    overflow-x: auto;
+    white-space: pre-wrap;
+    word-break: break-word;
+  }
+
+  /* Legal Footer */
+  footer {
+    border-top: 1px solid var(--border);
+    padding-top: 18px;
+    margin-top: 24px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  .footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    font-family: var(--mono);
+    font-size: 11.5px;
+  }
+
+  @media (max-width: 1024px) {
+    .controls-grid { grid-template-columns: 1fr; }
+    .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+    .pillars-grid { grid-template-columns: 1fr; }
+    .funnel-grid { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 600px) {
+    .topbar-inner { padding: 10px 14px; }
+    .page { padding: 16px 14px 40px; }
+    .kpi-grid { grid-template-columns: 1fr; }
+    .btn { width: 100%; white-space: normal; text-align: center; line-height: 1.3; }
+    .funnel-card, .ctrl-card, .pillar-card { min-width: 0; }
+    .cta-bar { width: 100%; }
+    .plate-stamp { white-space: normal; font-size: 10px; }
+    .plate-wrap svg { min-width: 640px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand-group">
+      <div class="brand-mark" aria-hidden="true">
+        <span class="bm-pv" title="External PV Glass"></span>
+        <span class="bm-gap" title="Ventilated Air Gap"></span>
+        <span class="bm-ins" title="Thermal Insulation"></span>
+        <span class="bm-wall" title="Structural Wall"></span>
+      </div>
+      <div class="brand-title">TABERNAIR &middot; OPEN BIPV INDEX 2026</div>
+    </div>
+    <nav class="nav-links" aria-label="Tabernair engineering tools">
+      <a href="https://www.tabernair.com/phase-atlas">Phase Atlas</a>
+      <a href="https://www.tabernair.com/spec-2026">SPEC-2026</a>
+      <a href="https://www.tabernair.com/building-xray">Building X-Ray</a>
+      <a href="https://www.tabernair.com/bipv-index" class="active">BIPV Index</a>
+    </nav>
+    <div class="cta-bar">
+      <a class="btn btn-brass" href="https://cal.com/martinstephen79/30min" target="_blank" rel="noopener">Book a 30-Min Scoping Call</a>
+      <span class="btn btn-outline">Paid B2B consulting (§ 14 BGB), fixed-fee scope on direct request</span>
+    </div>
+  </div>
+</header>
+
+<main class="page">
+  <section class="hero">
+    <div class="hero-left">
+      <div class="eyebrow">Open European Engineering Benchmark &middot; Author: Dr Martin Stephen</div>
+      <h1>The Open European BIPV Failure &amp; Replacement Index (2026 Edition)</h1>
+      <p class="hero-sub">
+        Coupled-physics lifecycle benchmark comparing 12 European commercial facade markets across 9 national statutory fire regimes on thermal yield tax, the height steps used in the Index, and 30-to-50-year PV module replacement exposure.
+      </p>
+    </div>
+    <div class="plate-stamp">TABERNAIR &middot; PLATE 04 &middot; BIPV INDEX &middot; ERLANGEN</div>
+  </section>
+
+  <div class="honesty-banner" role="note">
+    <div>
+      <strong>PRE-TEST HONESTY NOTICE:</strong>
+      Open nondimensional pre-test modelling (illustrative coupled physics, 1D formulation at T_amb = 25.0 C STC reference, c-Si gamma = -0.38%/K), not physical test data. Tabernair UG (haftungsbeschränkt) has no physical build and no physical test results yet. ILLUSTRATIVE PARAMETRIC ASSUMPTION (NOT EMPIRICAL FIELD DATA): city peak POA irradiance inputs (peak_poa_G_Wm2 = 740 to 920 W/m2), 7-to-10-year PV module SKU turnover, and 30-to-50-year commercial envelope horizons are parametric benchmark assumptions (ASSUMPTION).
+    </div>
+  </div>
+
+  <section class="controls-grid" aria-label="Benchmark controls">
+    <div class="ctrl-card">
+      <div class="ctrl-label">
+        <span>1. Reference Building Height (H)</span>
+        <span class="ctrl-val" id="val-height">22 m</span>
+      </div>
+      <div class="preset-row" id="height-presets">
+        <button type="button" class="preset-btn" data-h="10">10 m</button>
+        <button type="button" class="preset-btn" data-h="18">18 m</button>
+        <button type="button" class="preset-btn active" data-h="22">22 m</button>
+        <button type="button" class="preset-btn" data-h="28">28 m</button>
+        <button type="button" class="preset-btn" data-h="35">35 m</button>
+        <button type="button" class="preset-btn" data-h="52">52 m</button>
+      </div>
+      <input type="range" id="input-height" min="6" max="100" step="1" value="22" aria-label="Building height in metres">
+      <div class="range-ticks">
+        <span>6 m</span>
+        <span>22 m</span>
+        <span>50 m</span>
+        <span>75 m</span>
+        <span>100 m</span>
+      </div>
+    </div>
+
+    <div class="ctrl-card">
+      <div class="ctrl-label">
+        <span>2. Facade Architecture Mode</span>
+        <span class="ctrl-val" id="val-mode-psi">Psi_v = 0.62</span>
+      </div>
+      <div class="mode-stack" id="mode-buttons">
+        <button type="button" class="mode-btn" data-mode="sealed">
+          <span>Sealed / Under-Ventilated</span>
+          <span>Psi_v = 0.12</span>
+        </button>
+        <button type="button" class="mode-btn" data-mode="chimney">
+          <span>Open Chimney Gap</span>
+          <span>Psi_v = 0.95</span>
+        </button>
+        <button type="button" class="mode-btn active" data-mode="compartmentalised">
+          <span>Compartmentalised DIN 18516-1 VHF</span>
+          <span>Psi_v = 0.62</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="ctrl-card">
+      <div class="ctrl-label">
+        <span>3. Reproducible Open Exports</span>
+        <span class="ctrl-val">CC BY 4.0</span>
+      </div>
+      <div class="export-stack">
+        <button type="button" class="btn btn-brass" id="btn-export-png">Export 1600x1000 Architectural PNG Plate</button>
+        <button type="button" class="btn btn-cyan" id="btn-export-csv">Export 12-City CSV Dataset</button>
+        <div class="toast-msg" id="export-toast" role="status" aria-live="polite">Ready: live browser SVG-to-PNG and CSV exports.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="kpi-grid" aria-label="European benchmark summary">
+    <div class="kpi-card cyan" id="kpi-card-pass">
+      <div class="kpi-label">Markets in Coupled PASS Window</div>
+      <div class="kpi-val" id="kpi-pass">12 / 12</div>
+      <div class="kpi-sub" id="kpi-pass-sub">Active height 22 m | 9 national fire regimes</div>
+    </div>
+    <div class="kpi-card cyan" id="kpi-card-tcell">
+      <div class="kpi-label">12-City Mean Cell Temp (T_cell)</div>
+      <div class="kpi-val" id="kpi-tcell">48.3 C</div>
+      <div class="kpi-sub" id="kpi-tcell-sub">Range 46.0 to 51.1 C | vs fully sealed (Psi_v = 0)</div>
+    </div>
+    <div class="kpi-card cyan" id="kpi-card-yield">
+      <div class="kpi-label" id="kpi-yield-label">Mean Yield Delta vs Fully Sealed</div>
+      <div class="kpi-val" id="kpi-yield">+11.6%</div>
+      <div class="kpi-sub" id="kpi-yield-sub">Peak c-Si (-0.38%/K, T_amb = 25.0 C)</div>
+    </div>
+    <div class="kpi-card cyan" id="kpi-card-rep">
+      <div class="kpi-label">30-to-50-Yr Replacement Exposure</div>
+      <div class="kpi-val" id="kpi-rep">PROTECTED</div>
+      <div class="kpi-sub" id="kpi-rep-sub">3 to 5 PV SKU cycles | Multi-manufacturer bays</div>
+    </div>
+  </section>
+
+  <section class="plate-wrap" aria-label="European BIPV Risk-Matrix Architectural Plate">
+    <svg id="bipv-index-plate-svg" viewBox="0 0 1600 1000" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tabernair PLATE 04 Open European BIPV Failure and Replacement Index 2026"></svg>
+  </section>
+
+  <div class="section-head">
+    <h2>12-City European BIPV Benchmark Matrix (Live at Selected Height &amp; Mode)</h2>
+    <div class="section-hint">Click any column header to sort &middot; Exact Phase Atlas coupled 1D parity (0.0 delta)</div>
+  </div>
+  <section class="table-wrap" aria-label="Sortable 12-city benchmark table">
+    <table id="benchmark-table">
+      <thead>
+        <tr>
+          <th data-sort="name">Market</th>
+          <th data-sort="codeShort">Statutory Regime</th>
+          <th data-sort="G">Peak POA G (W/m2)</th>
+          <th data-sort="t1">Height step used in the Index, t1 / t2 (m)</th>
+          <th data-sort="gkLabel">Active Regime at H</th>
+          <th data-sort="tCell">T_cell (C)</th>
+          <th data-sort="yieldPreservedPct">Yield vs Sealed (%)</th>
+          <th data-sort="yieldVsVhf">Delta vs VHF (%)</th>
+          <th data-sort="raH">Stack Ra_H</th>
+          <th data-sort="assetStatus">Status</th>
+        </tr>
+      </thead>
+      <tbody id="benchmark-tbody"></tbody>
+    </table>
+  </section>
+
+  <div class="section-head">
+    <h2>Three Coupled Lifecycle Failure Modes of Commercial BIPV Facades</h2>
+    <div class="section-hint">Why isolated electrical, fire, or cladding decisions strand 30-to-50-year assets</div>
+  </div>
+  <section class="pillars-grid">
+    <article class="pillar-card">
+      <div class="pillar-kicker">Failure Mode 01 &middot; Thermal Yield Tax</div>
+      <h3>Rear Air Stagnation Lifts T_cell Toward 70-80 C</h3>
+      <p>
+        Sealed or under-ventilated BIPV laminates (Psi_v = 0.12) trap rear heat under peak facade irradiance (G = 740 to 920 W/m2), imposing a direct IEC 61215 c-Si output penalty (-0.38%/K) relative to ventilated DIN 18516-1 VHF assemblies (Psi_v = 0.62).
+      </p>
+    </article>
+    <article class="pillar-card">
+      <div class="pillar-kicker">Failure Mode 02 &middot; Plume-Spread Governance</div>
+      <h3>Height Steps Used in the Index, City by City</h3>
+      <p>
+        An uncompartmentalised open chimney air gap (Psi_v = 0.95) drives turbulent natural convection (Ra_H &gt; 1e12). The Index marks the height step used for each country in the table; in several countries facade fire requirements already apply below that step.</p>
+        </p>
+        <details class="index-height-steps" style="margin-top:12px">
+          <summary style="cursor:pointer;color:#C5A059">How each country's height step relates to its facade fire rules</summary>
+          <ul style="margin:10px 0 0 18px;padding:0">
+          <li><strong>Germany (Munich, Frankfurt, Berlin, Hamburg):</strong> The exterior-wall cladding and rear-ventilated fire rules in MBO § 28(2), (3) and (4) sentence 1, and the corresponding state provisions (BayBO Art. 26(5), HBO § 31(5), BauO Bln § 28(5), HBauO § 28(5)), do not apply to building classes 1 to 3. They apply from building class 4, that is, where the floor level of the highest storey in which an occupied room is possible is more than 7 m above mean ground level. 13 m is the upper limit of building class 4 and the boundary to building class 5, not the first cladding trigger. 22 m is the high-rise (Hochhaus) threshold, more than 22 m on the same floor-level datum.</li>
+          <li><strong>Switzerland (Zurich):</strong> VKF fire-protection rules classify buildings by Gesamthöhe: low height up to 11 m, medium height up to 30 m, high-rise above 30 m. 11 m is the boundary at which the additional facade measures for medium-height buildings apply; it should not be described as the first fire requirement without checking the requirements for low-height buildings.</li>
+          <li><strong>Austria (Vienna):</strong> OIB Guideline 2 (May 2023), section 3.5, applies the facade fire requirements to building classes 4 and 5. 11 m Fluchtniveau is the upper limit of building class 4, not the first facade trigger. Building class 3 is limited to not more than three above-ground storeys and a Fluchtniveau of not more than 7.00 m.</li>
+          <li><strong>Sweden (Stockholm):</strong> For new cases from 1 July 2026, Boverket's fire rules are BFS 2024:7 as amended by BFS 2025:10, not BBR. The stricter facade requirement (non-combustible facade parts, 5 kap. 48 §) applies to building class 1, defined as buildings of three to twenty storeys above ground, with stated exceptions. Building classes 2 and 3 still require facade cladding of at least D-s2,d2 (5 kap. 49 §). The Index value '~8 m' is not a statutory metre threshold.</li>
+          <li><strong>United Kingdom (London):</strong> Approved Document B Table 10.1 requires class A2-s1, d0 for the external surface of residential buildings (purpose groups 1 and 2) more than 11 m in height, measured to the floor surface of the storey above the lowest ground level adjoining the building; at 11 m or less the requirement is lower or absent depending on boundary distance. Paragraph 10.4 asks for consideration of external-wall materials at any height. 18 m is a later step: regulation 7(2) applies to relevant buildings with a storey at least 18 m above ground level, and a higher-risk building under the Building Safety Act 2022 is at least 18 m high or has at least 7 storeys.</li>
+          <li><strong>France (Paris):</strong> In France, 28 m is the high-rise (IGH) threshold only for buildings other than residential: more than 28 m from the underside of the floor of the last level to the highest ground level usable by fire and rescue vehicles (CCH art. R146-3). Residential buildings are IGH only above 50 m. Residential facade fire rules start well below 28 m: the arrêté of 31 January 1986 requires external facings of at least D-s3, d0 for the first and second families (art. 12), and applies facade-system requirements (art. 13) and the C+D rule (art. 14) to the third family, which extends up to 28 m, and to the fourth family, up to 50 m. 28 m is therefore not the first facade fire trigger.</li>
+          <li><strong>Netherlands (Amsterdam):</strong> Under Bbl art. 4.44, exterior surfaces must meet the fire class in table 4.42 (paragraph 1), and the lowest 2.5 m must be class B where a floor intended for persons is at least 5 m above meetniveau (paragraph 3). The part of an exterior surface higher than 13 m must be class B (paragraph 2). Meetniveau is the level of the adjoining terrain at the building entrance. 13 m is a stricter step, not the first facade requirement. 70 m is the threshold for the high-building regime (art. 4.88).</li>
+          <li><strong>Italy (Milan):</strong> DM 30 March 2022, RTV V.13, classifies building enclosures by the elevation of all floors, occupancy and risk profile. Class SA (no reaction-to-fire requirement) covers buildings whose floors are all at -1 m &lt; h &lt;= 12 m with occupancy of 300 or fewer and no D1/D2 compartments, and single-storey buildings. SB covers floors at h &lt;= 24 m without D1/D2. A building below 12 m can still be SB, for example with more than 300 occupants.</li>
+          <li><strong>Belgium (Brussels):</strong> The royal decree of 7 July 1994 classifies buildings by height h, measured from the finished floor of the highest level to the lowest level of the roads around the building usable by fire-service vehicles: low below 10 m, medium from 10 m to 25 m, high above 25 m. Annex 5/1 Table V sets facade reaction-to-fire classes for low buildings as well, so 10 m is where the facade requirements become stricter, not where they start.</li>
+          </ul>
+        </details>
+    </article>
+    <article class="pillar-card">
+      <div class="pillar-kicker">Failure Mode 03 &middot; 30-to-50-Yr Replacement Lock-In</div>
+      <h3>Envelope Life (30-50 yr) vs PV SKU Turnover (7-10 yr)</h3>
+      <p>
+        Commercial facades outlast 3 to 5 PV module SKU generations. Proprietary sealed laminates expose owners to single-vendor stranded-asset risk, whereas compartmentalised DIN 18516-1 VHF bays are designed to accept third-party IEC 61215 / IEC 61730-qualified PV modules over the full facade lifecycle.
+      </p>
+    </article>
+  </section>
+
+  <section class="funnel-grid" aria-label="Commercial conversion and open citation">
+    <div class="funnel-card">
+      <h3>Commission a Project-Specific Coupled-Physics Dossier</h3>
+      <p id="funnel-desc">
+        Move from European pre-test screening to a project-specific facade dossier covering thermal yield, national statutory fire-break intervals, and multi-manufacturer PV bay replaceability before tender lock-in.
+      </p>
+      <div class="offer-row">
+        <a class="btn btn-brass" href="https://cal.com/martinstephen79/30min" target="_blank" rel="noopener">Book a 30-Min Scoping Call</a>
+        <span class="btn btn-outline">Paid B2B consulting (§ 14 BGB), fixed-fee scope on direct request</span>
+      </div>
+    </div>
+    <div class="funnel-card">
+      <h3>Open Citation (Zenodo / CC BY 4.0)</h3>
+      <p>Cite this reproducible 2026 benchmark dataset and coupled pre-test formulation in architectural tenders, ESG audits, and research:</p>
+      <div class="cite-box" id="citation-text">Stephen, Dr Martin (2026). The Open European BIPV Failure &amp; Replacement Index (2026 Edition). Tabernair UG (haftungsbeschränkt), Erlangen, Germany. URL: https://www.tabernair.com/bipv-index (Open nondimensional pre-test modelling; CC BY 4.0).</div>
+    </div>
+  </section>
+
+  <footer>
+    <div>
+      &copy; 2026 Tabernair UG (haftungsbeschränkt), Erlangen, Germany &middot; Paid B2B Consulting (&sect; 14 BGB) &middot;
+      <a href="mailto:martin_stephen79@tabernair.com">martin_stephen79@tabernair.com</a> &middot;
+      <a href="https://cal.com/martinstephen79/30min" target="_blank" rel="noopener">cal.com/martinstephen79/30min</a>
+    </div>
+    <div class="footer-links">
+      <a href="https://www.tabernair.com/">tabernair.com</a>
+      <a href="https://www.tabernair.com/phase-atlas">Phase Atlas</a>
+      <a href="https://www.tabernair.com/spec-2026">SPEC-2026</a>
+      <a href="https://www.tabernair.com/building-xray">Building X-Ray</a>
+      <a href="https://www.tabernair.com/impressum">Impressum</a>
+      <a href="https://www.tabernair.com/privacy">Privacy</a>
+      <a href="https://www.tabernair.com/datenschutz">Datenschutz</a>
+    </div>
+  </footer>
+</main>
+
+<script>
+(function() {
+  "use strict";
+
+  var SVG_NS = "http://www.w3.org/2000/svg";
+
+  /* Exact Coupled-Physics Constants from bipv_phase_atlas.html (0.0 delta parity) */
+  var T_AMB = 25.0;
+  var GAMMA = 0.0038;
+  var G_ACC = 9.81;
+  var BETA = 1.0 / 310.0;
+  var NU = 1.68e-5;
+  var PR = 0.71;
+
+  /* 12 European Commercial Facade Markets across 9 National Statutory Fire Regimes */
+  var CITIES = [
+    { id: "munich",    name: "Munich",    country: "DE", label: "Munich (DE)",    G: 850, t1: 13, t2: 22, t1Inc: false, t2Inc: false,
+      t1Label: "13 m MBO GK 4/5 boundary", t2Label: "22 m MBO Hochhaus",
+      r0: "MBO at or below 13 m (cladding rules from building class 4, above 7 m)", r1: "MBO GK 5 (13-22 m)", r2: "MBO Hochhaus (>22 m)",
+      codeShort: "DE MBO / BayBO", dx: 10, dy: -8 },
+    { id: "frankfurt", name: "Frankfurt", country: "DE", label: "Frankfurt (DE)", G: 900, t1: 13, t2: 22, t1Inc: false, t2Inc: false,
+      t1Label: "13 m MBO GK 4/5 boundary", t2Label: "22 m MBO Hochhaus",
+      r0: "MBO at or below 13 m (cladding rules from building class 4, above 7 m)", r1: "MBO GK 5 (13-22 m)", r2: "MBO Hochhaus (>22 m)",
+      codeShort: "DE MBO / HBO", dx: 10, dy: -8 },
+    { id: "berlin",    name: "Berlin",    country: "DE", label: "Berlin (DE)",    G: 810, t1: 13, t2: 22, t1Inc: false, t2Inc: false,
+      t1Label: "13 m MBO GK 4/5 boundary", t2Label: "22 m MBO Hochhaus",
+      r0: "MBO at or below 13 m (cladding rules from building class 4, above 7 m)", r1: "MBO GK 5 (13-22 m)", r2: "MBO Hochhaus (>22 m)",
+      codeShort: "DE MBO / BauO Bln", dx: 10, dy: -10 },
+    { id: "hamburg",   name: "Hamburg",   country: "DE", label: "Hamburg (DE)",   G: 770, t1: 13, t2: 22, t1Inc: false, t2Inc: false,
+      t1Label: "13 m MBO GK 4/5 boundary", t2Label: "22 m MBO Hochhaus",
+      r0: "MBO at or below 13 m (cladding rules from building class 4, above 7 m)", r1: "MBO GK 5 (13-22 m)", r2: "MBO Hochhaus (>22 m)",
+      codeShort: "DE MBO / HBauO", dx: -10, dy: -12, anchor: "end" },
+    { id: "zurich",    name: "Zurich",    country: "CH", label: "Zurich (CH)",    G: 820, t1: 11, t2: 30, t1Inc: false, t2Inc: false,
+      t1Label: "11 m VKF Mittlere Hoehe", t2Label: "30 m VKF Hochhaus",
+      r0: "VKF Geringe Hoehe (<=11 m)", r1: "VKF Mittlere Hoehe (11-30 m)", r2: "VKF Hochhaus (>30 m)",
+      codeShort: "CH VKF BSV 2015", dx: -10, dy: 14, anchor: "end" },
+    { id: "vienna",    name: "Vienna",    country: "AT", label: "Vienna (AT)",    G: 840, t1: 11, t2: 22, t1Inc: false, t2Inc: false,
+      t1Label: "11 m OIB GK 4/5 boundary", t2Label: "22 m OIB Hochhaus",
+      r0: "OIB at or below 11 m (facade rules apply to GK 4 and 5)", r1: "OIB GK 5 (11-22 m)", r2: "OIB Hochhaus (>22 m)",
+      codeShort: "AT OIB RL 2", dx: 10, dy: 14 },
+    { id: "stockholm", name: "Stockholm", country: "SE", label: "Stockholm (SE)", G: 740, t1: 8,  t2: 24, t1Inc: true,  t2Inc: false,
+      t1Label: "8 m Index step (SE rules by storeys, BFS 2024:7)", t2Label: "24 m Index step (SE rules by storeys)",
+      r0: "SE below Index step 8 m (rules by storeys)", r1: "SE Index step 8 to 24 m (rules by storeys)", r2: "SE above Index step 24 m (rules by storeys)",
+      codeShort: "SE BFS 2024:7 / 2025:10", dx: 10, dy: 12 },
+    { id: "london",    name: "London",    country: "UK", label: "London (UK)",    G: 760, t1: 11, t2: 18, t1Inc: false, t2Inc: true,
+      t1Label: "more than 11 m UK ADB", t2Label: "18 m BSA Higher-Risk",
+      r0: "UK ADB (11 m or less)", r1: "UK ADB more than 11 m to <18 m", r2: "UK BSA Higher-Risk (>=18 m)",
+      codeShort: "UK ADB / BSA 2022", dx: -10, dy: 14, anchor: "end" },
+    { id: "paris",     name: "Paris",     country: "FR", label: "Paris (FR)",     G: 860, t1: 28, t2: 50, t1Inc: false, t2Inc: false,
+      t1Label: "28 m FR IGH (non-residential)", t2Label: "50 m FR IGH Residential",
+      r0: "FR at or below 28 m (residential IGH only >50 m)", r1: "FR IGH Non-Res (28-50 m)", r2: "FR IGH Residential (>50 m)",
+      codeShort: "FR CCH / IGH", dx: 10, dy: -8 },
+    { id: "amsterdam", name: "Amsterdam", country: "NL", label: "Amsterdam (NL)", G: 780, t1: 13, t2: 70, t1Inc: false, t2Inc: false,
+      t1Label: "13 m NL Bbl (class B above)", t2Label: "70 m NL Bbl High-Rise",
+      r0: "NL Bbl at or below 13 m (facade class requirements already apply)", r1: "NL Bbl class B for the part of the exterior above 13 m (stricter step)", r2: "NL Bbl High-Rise (>70 m)",
+      codeShort: "NL Bbl / EN 13501-1", dx: 10, dy: -22 },
+    { id: "milan",     name: "Milan",     country: "IT", label: "Milan (IT)",     G: 920, t1: 12, t2: 24, t1Inc: false, t2Inc: false,
+      t1Label: "12 m IT RTV V.13 (occupancy conditions)", t2Label: "24 m IT High-Rise",
+      r0: "IT RTV V.13 (<=12 m)", r1: "IT RTV V.13 (12-24 m)", r2: "IT High-Rise (>24 m)",
+      codeShort: "IT RTV V.13", dx: -10, dy: 14, anchor: "end" },
+    { id: "brussels",  name: "Brussels",  country: "BE", label: "Brussels (BE)",  G: 790, t1: 10, t2: 25, t1Inc: true,  t2Inc: false,
+      t1Label: "10 m BE KB Medium (stricter step)", t2Label: "25 m BE KB High-Rise",
+      r0: "BE KB Low (<10 m)", r1: "BE KB Medium (10-25 m)", r2: "BE KB High-Rise (>25 m)",
+      codeShort: "BE KB Basisnormen", dx: 10, dy: 14 }
+  ];
+
+  var MODES = {
+    sealed: {
+      id: "sealed",
+      name: "Sealed / Under-Ventilated",
+      short: "Sealed Air Gap",
+      v: 0.12
+    },
+    chimney: {
+      id: "chimney",
+      name: "Open Chimney Gap",
+      short: "Open Chimney Gap",
+      v: 0.95
+    },
+    compartmentalised: {
+      id: "compartmentalised",
+      name: "Compartmentalised DIN 18516-1 VHF",
+      short: "Compartmentalised VHF",
+      v: 0.62
+    }
+  };
+
+  var state = {
+    H: 22,
+    mode: "compartmentalised",
+    sortKey: "t1",
+    sortDir: "asc"
+  };
+
+  function formatSci(val) {
+    if (!isFinite(val) || val <= 0) return "N/A";
+    var exp = Math.floor(Math.log10(val));
+    var mant = val / Math.pow(10, exp);
+    return mant.toFixed(1) + "e" + exp;
+  }
+
+  function crossedThreshold(H, t, inclusive) {
+    return inclusive ? (H >= t) : (H > t);
+  }
+
+  /* Exact calcPhysics(H, G, v, cityRef) parity */
+  function calcPhysics(H, G, v, cityRef) {
+    var c = cityRef || CITIES[0];
+    var tSealed = T_AMB + 0.05882 * G;
+    var coolingFrac = 0.58 * (1.0 - Math.exp(-3.6 * v));
+    var tCell = T_AMB + (tSealed - T_AMB) * (1.0 - coolingFrac);
+    var deltaT = tCell - tSealed;
+
+    var derateSealed = GAMMA * Math.max(0, tSealed - T_AMB);
+    var derateCell = GAMMA * Math.max(0, tCell - T_AMB);
+    var yieldPreservedPct = ((1.0 - derateCell) / (1.0 - derateSealed) - 1.0) * 100.0;
+
+    var isSealedStack = v < 0.15;
+    var dTAir = Math.max(2.0, (tCell - T_AMB) * 0.55);
+    var grH = isSealedStack ? 0 : (G_ACC * BETA * dTAir * Math.pow(H, 3)) / (NU * NU);
+    var raH = isSealedStack ? 0 : grH * PR;
+    var raDisplay = isSealedStack ? "N/A" : formatSci(raH);
+    var raSub = isSealedStack
+      ? "Sealed air gap (no stack flow)"
+      : (raH >= 1e9 ? "Turbulent natural convection" : "Transitional stack flow");
+
+    var plumeVMin = Math.max(0.68, 0.80 - 0.0022 * Math.max(0, H - 10));
+    var aboveT1 = crossedThreshold(H, c.t1, c.t1Inc);
+    var aboveT2 = crossedThreshold(H, c.t2, c.t2Inc);
+
+    var zone = "coupled";
+    var assetStatus = "PASS";
+    var assetSub = "Multi-manufacturer replaceable bays";
+
+    if (v >= plumeVMin && aboveT1) {
+      zone = "plume";
+      assetStatus = "HOLD";
+      assetSub = "Fire-break governance required";
+    } else if (v < 0.42 || tCell >= 65.0) {
+      zone = "thermal";
+      assetStatus = v < 0.15 ? "LOCK-IN" : "DEGRADED";
+      assetSub = v < 0.15 ? "Single-vendor laminate lock-in risk" : "Sub-optimal thermal lifecycle";
+    }
+
+    var gkLabel = c.r0;
+    if (aboveT2) gkLabel = c.r2;
+    else if (aboveT1) gkLabel = c.r1;
+
+    var ventLabel = "Balanced VHF";
+    if (v < 0.15) ventLabel = "Sealed / Closed-Back";
+    else if (v < 0.42) ventLabel = "Under-Ventilated";
+    else if (v >= plumeVMin && aboveT1) ventLabel = "Open Chimney";
+    else if (v >= plumeVMin && !aboveT1) ventLabel = "High-Conductance VHF";
+
+    /* Single source of truth for replaceability and visual accent */
+    var repState = zone === "coupled" ? "protected" : (zone === "plume" ? "hold" : "lockin");
+
+    return {
+      tSealed: tSealed,
+      tCell: tCell,
+      deltaT: deltaT,
+      yieldPreservedPct: yieldPreservedPct,
+      derateCell: derateCell,
+      isSealedStack: isSealedStack,
+      grH: grH,
+      raH: raH,
+      raDisplay: raDisplay,
+      raSub: raSub,
+      plumeVMin: plumeVMin,
+      zone: zone,
+      assetStatus: assetStatus,
+      assetSub: assetSub,
+      gkLabel: gkLabel,
+      ventLabel: ventLabel,
+      repState: repState,
+      aboveT1: aboveT1,
+      aboveT2: aboveT2
+    };
+  }
+
+  function svgEl(tag, attrs, text) {
+    var el = document.createElementNS(SVG_NS, tag);
+    if (attrs) {
+      var keys = Object.keys(attrs);
+      for (var i = 0; i < keys.length; i++) {
+        el.setAttribute(keys[i], String(attrs[keys[i]]));
+      }
+    }
+    if (text !== undefined && text !== null) {
+      el.textContent = String(text);
+    }
+    return el;
+  }
+
+  function clearNode(node) {
+    while (node.firstChild) node.removeChild(node.firstChild);
+  }
+
+  function computeRows(H, modeId) {
+    var mode = MODES[modeId];
+    var vhfMode = MODES.compartmentalised;
+    var rows = [];
+    for (var i = 0; i < CITIES.length; i++) {
+      var c = CITIES[i];
+      var p = calcPhysics(H, c.G, mode.v, c);
+      var pVhf = calcPhysics(H, c.G, vhfMode.v, c);
+      var yieldVsVhf = ((1.0 - p.derateCell) / (1.0 - pVhf.derateCell) - 1.0) * 100.0;
+      rows.push({
+        city: c,
+        id: c.id,
+        name: c.name,
+        country: c.country,
+        label: c.label,
+        codeShort: c.codeShort,
+        G: c.G,
+        t1: c.t1,
+        t2: c.t2,
+        gkLabel: p.gkLabel,
+        tCell: p.tCell,
+        tSealed: p.tSealed,
+        deltaT: p.deltaT,
+        yieldPreservedPct: p.yieldPreservedPct,
+        yieldVsVhf: yieldVsVhf,
+        raH: p.raH,
+        raDisplay: p.raDisplay,
+        zone: p.zone,
+        assetStatus: p.assetStatus,
+        repState: p.repState,
+        ventLabel: p.ventLabel,
+        aboveT1: p.aboveT1,
+        aboveT2: p.aboveT2
+      });
+    }
+    return rows;
+  }
+
+  function renderPlateSvg(rows) {
+    var svg = document.getElementById("bipv-index-plate-svg");
+    clearNode(svg);
+
+    var mode = MODES[state.mode];
+    var H = state.H;
+
+    /* Canvas Background */
+    svg.appendChild(svgEl("rect", { x: 0, y: 0, width: 1600, height: 1000, fill: "#0A0D12" }));
+
+    /* Outer Architectural Frame */
+    svg.appendChild(svgEl("rect", { x: 12, y: 12, width: 1576, height: 976, fill: "none", stroke: "#1F2836", "stroke-width": 1.2 }));
+
+    /* Top Header Band */
+    svg.appendChild(svgEl("line", { x1: 68, y1: 106, x2: 1572, y2: 106, stroke: "#1F2836", "stroke-width": 1 }));
+
+    /* 4-Layer Facade Cross-Section Mark */
+    var markG = svgEl("g", { transform: "translate(84, 30)" });
+    markG.appendChild(svgEl("rect", { x: 0, y: 0, width: 6, height: 48, fill: "#C5A059" }));
+    markG.appendChild(svgEl("rect", { x: 10, y: 0, width: 10, height: 48, fill: "rgba(76,184,212,0.18)", stroke: "#4CB8D4", "stroke-width": 1.2 }));
+    markG.appendChild(svgEl("rect", { x: 24, y: 0, width: 8, height: 48, fill: "#3A4659" }));
+    markG.appendChild(svgEl("rect", { x: 36, y: 0, width: 10, height: 48, fill: "#6D7A8E" }));
+    markG.appendChild(svgEl("text", { x: 56, y: 12, fill: "#C5A059", "font-family": "ui-monospace,monospace", "font-size": 10.5, "letter-spacing": "1.6" }, "4-LAYER FACADE MARK: PV GLASS | VENTILATED AIR GAP | INSULATION | WALL"));
+    markG.appendChild(svgEl("text", { x: 56, y: 36, fill: "#E8EDF4", "font-family": "-apple-system,Segoe UI,Roboto,sans-serif", "font-size": 24, "font-weight": "700" }, "THE OPEN EUROPEAN BIPV FAILURE & REPLACEMENT INDEX (2026)"));
+    markG.appendChild(svgEl("text", { x: 56, y: 56, fill: "#9AA6B8", "font-family": "ui-monospace,monospace", "font-size": 12 }, "Active Profile: H = " + H + " m | Mode: " + mode.name + " (Psi_v = " + mode.v.toFixed(2) + ") | 12 Markets / 9 Statutory Fire Regimes | T_amb = 25.0 C"));
+    svg.appendChild(markG);
+
+    /* Top-Right Architectural Plate Stamp */
+    svg.appendChild(svgEl("rect", { x: 1164, y: 30, width: 408, height: 34, rx: 3, fill: "rgba(197,160,89,0.12)", stroke: "#C5A059", "stroke-width": 1.2 }));
+    svg.appendChild(svgEl("text", { x: 1368, y: 51, "text-anchor": "middle", fill: "#C5A059", "font-family": "ui-monospace,monospace", "font-size": 11.5, "font-weight": "700", "letter-spacing": "1.2" }, "TABERNAIR · PLATE 04 · BIPV INDEX · ERLANGEN"));
+
+    /* Geometry for Fig. 1 (aligned 0 px with Left Pure-Metre Brass Elevation Datum Ruler) */
+    var PLOT = { left: 136, right: 930, top: 152, bottom: 592 };
+    var PW = PLOT.right - PLOT.left;
+    var PH = PLOT.bottom - PLOT.top;
+    var H_MAX = 100;
+    function yFromM(m) {
+      var clamped = Math.max(0, Math.min(H_MAX, m));
+      return PLOT.bottom - (clamped / H_MAX) * PH;
+    }
+
+    /* Left Vertical Matte Brass Pure-Metre Elevation Datum Ruler (0 px aligned to PLOT.top..PLOT.bottom) */
+    svg.appendChild(svgEl("line", { x1: 52, y1: PLOT.top, x2: 52, y2: PLOT.bottom, stroke: "#C5A059", "stroke-width": 2 }));
+    svg.appendChild(svgEl("text", { x: 34, y: PLOT.top - 12, "text-anchor": "middle", fill: "#C5A059", "font-family": "ui-monospace,monospace", "font-size": 10, "font-weight": "700" }, "ELEV (m)"));
+    var rulerTicks = [0, 10, 20, 30, 50, 70, 100];
+    for (var rt = 0; rt < rulerTicks.length; rt++) {
+      var mVal = rulerTicks[rt];
+      var ry = yFromM(mVal);
+      svg.appendChild(svgEl("line", { x1: 42, y1: ry, x2: 56, y2: ry, stroke: "#C5A059", "stroke-width": 1.3 }));
+      svg.appendChild(svgEl("text", { x: 38, y: ry + 3.5, "text-anchor": "end", fill: "#C5A059", "font-family": "ui-monospace,monospace", "font-size": 10 }, mVal + " m"));
+    }
+    /* Active H pointer on Brass Ruler */
+    var yH = yFromM(H);
+    svg.appendChild(svgEl("polygon", { points: "54," + yH + " 66," + (yH - 5) + " 66," + (yH + 5), fill: "#C5A059" }));
+
+    /* FIG 1: European 12-City Coupled Risk-Matrix Plot */
+    svg.appendChild(svgEl("rect", { x: 84, y: 120, width: 868, height: 506, rx: 4, fill: "#10151E", stroke: "#1F2836", "stroke-width": 1 }));
+    svg.appendChild(svgEl("text", { x: 102, y: 141, fill: "#C5A059", "font-family": "ui-monospace,monospace", "font-size": 10, "font-weight": "700", "letter-spacing": "0.5" }, "FIG. 1  EUROPEAN 12-CITY HEIGHT STEP (t1 TO t2) USED IN THE INDEX VS PEAK POA IRRADIANCE G (W/m2)"));
+
+    /* X-axis maps Peak POA Irradiance G (720..940 W/m2) or Yield Preserved vs Sealed (0..16%) */
+    /* Using Peak POA Irradiance G (720..940 W/m2) on X guarantees zero horizontal collapse across all 3 modes (even Sealed where yieldPreservedPct is tightly clustered around 2.5-3.2%) while showing exact Yield Delta in every city callout! */
+    var G_MIN = 720;
+    var G_MAX = 945;
+    function xFromG(g) {
+      return PLOT.left + ((g - G_MIN) / (G_MAX - G_MIN)) * PW;
+    }
+
+    /* Gridlines */
+    var yGrid = [0, 10, 20, 30, 50, 70, 100];
+    for (var yg = 0; yg < yGrid.length; yg++) {
+      var gy = yFromM(yGrid[yg]);
+      svg.appendChild(svgEl("line", { x1: PLOT.left, y1: gy, x2: PLOT.right, y2: gy, stroke: "#1C2533", "stroke-width": 1 }));
+      svg.appendChild(svgEl("text", { x: PLOT.left - 10, y: gy + 3.5, "text-anchor": "end", fill: "#7E8BA0", "font-family": "ui-monospace,monospace", "font-size": 10 }, yGrid[yg] + " m"));
+    }
+    var xGrid = [740, 780, 820, 860, 900, 940];
+    for (var xg = 0; xg < xGrid.length; xg++) {
+      var gx = xFromG(xGrid[xg]);
+      svg.appendChild(svgEl("line", { x1: gx, y1: PLOT.top, x2: gx, y2: PLOT.bottom, stroke: "#1C2533", "stroke-width": 1 }));
+      svg.appendChild(svgEl("text", { x: gx, y: PLOT.bottom + 16, "text-anchor": "middle", fill: "#7E8BA0", "font-family": "ui-monospace,monospace", "font-size": 10 }, xGrid[xg] + " W/m2"));
+    }
+
+    /* Axes */
+    svg.appendChild(svgEl("line", { x1: PLOT.left, y1: PLOT.top, x2: PLOT.left, y2: PLOT.bottom, stroke: "#324056", "stroke-width": 1.3 }));
+    svg.appendChild(svgEl("line", { x1: PLOT.left, y1: PLOT.bottom, x2: PLOT.right, y2: PLOT.bottom, stroke: "#324056", "stroke-width": 1.3 }));
+    svg.appendChild(svgEl("text", { x: (PLOT.left + PLOT.right) / 2, y: PLOT.bottom + 32, "text-anchor": "middle", fill: "#9AA6B8", "font-family": "ui-monospace,monospace", "font-size": 10.5 }, "CITY PEAK PLANE-OF-ARRAY IRRADIANCE G (W/m2)  |  STEM = INDEX HEIGHT STEP t1 TO t2 BAND (m)"));
+
+    /* Active Building Height Horizontal Datum Line */
+    svg.appendChild(svgEl("line", { x1: PLOT.left, y1: yH, x2: PLOT.right, y2: yH, stroke: "#C5A059", "stroke-width": 1.6, "stroke-dasharray": "6,4" }));
+    svg.appendChild(svgEl("rect", { x: PLOT.right - 168, y: Math.max(PLOT.top + 4, yH - 22), width: 164, height: 18, rx: 2, fill: "#0A0D12", stroke: "#C5A059", "stroke-width": 1 }));
+    svg.appendChild(svgEl("text", { x: PLOT.right - 86, y: Math.max(PLOT.top + 16, yH - 10), "text-anchor": "middle", fill: "#C5A059", "font-family": "ui-monospace,monospace", "font-size": 10, "font-weight": "700" }, "ACTIVE HEIGHT H = " + H + " m"));
+
+    /* Plot 12 Cities (t1 -> t2 statutory stem + status-coded node at t1) */
+    for (var i = 0; i < rows.length; i++) {
+      var r = rows[i];
+      var cx = xFromG(r.G);
+      var cy1 = yFromM(r.t1);
+      var cy2 = yFromM(r.t2);
+      var col = r.repState === "protected" ? "#4CB8D4" : "#E05A47";
+
+      /* Vertical statutory band stem t1 -> t2 */
+      svg.appendChild(svgEl("line", { x1: cx, y1: cy1, x2: cx, y2: cy2, stroke: col, "stroke-width": 2.4, "stroke-opacity": "0.65", "data-city-stem": r.id }));
+      /* t2 High-Rise cap tick */
+      svg.appendChild(svgEl("line", { x1: cx - 5, y1: cy2, x2: cx + 5, y2: cy2, stroke: col, "stroke-width": 2 }));
+      /* t1 Index height step dot */
+      svg.appendChild(svgEl("circle", { cx: cx, cy: cy1, r: 5.5, fill: col, stroke: "#0A0D12", "stroke-width": 1.5 }));
+
+      /* Non-overlapping architectural callout placement per city */
+      var placements = {
+        stockholm: { lx: cx - 4,  ly: cy2 - 8,  anchor: "start",  fromY: cy2 },
+        london:    { lx: cx,      ly: cy1 + 22, anchor: "middle", fromY: cy1 },
+        hamburg:   { lx: cx - 6,  ly: cy2 - 46, anchor: "end",    fromY: cy2 },
+        amsterdam: { lx: cx + 8,  ly: cy2 + 4,  anchor: "start",  fromY: cy2 },
+        brussels:  { lx: cx + 4,  ly: cy1 + 26, anchor: "start",  fromY: cy1 },
+        berlin:    { lx: cx - 6,  ly: cy2 - 62, anchor: "end",    fromY: cy2 },
+        zurich:    { lx: cx + 6,  ly: cy2 - 8,  anchor: "start",  fromY: cy2 },
+        vienna:    { lx: cx,      ly: cy1 + 22, anchor: "middle", fromY: cy1 },
+        munich:    { lx: cx - 6,  ly: cy2 - 76, anchor: "end",    fromY: cy2 },
+        paris:     { lx: cx + 8,  ly: cy2 + 4,  anchor: "start",  fromY: cy2 },
+        frankfurt: { lx: cx - 6,  ly: cy2 - 44, anchor: "end",    fromY: cy2 },
+        milan:     { lx: cx,      ly: cy1 + 24, anchor: "middle", fromY: cy1 }
+      };
+      var pl = placements[r.id] || { lx: cx + 8, ly: cy2 - 8, anchor: "start", fromY: cy2 };
+      if (Math.abs(pl.ly - pl.fromY) > 10) {
+        svg.appendChild(svgEl("line", { x1: cx, y1: pl.fromY, x2: cx, y2: pl.ly + 2, stroke: "#324056", "stroke-width": 0.9, "stroke-dasharray": "2,2" }));
+      }
+      svg.appendChild(svgEl("text", { x: pl.lx, y: pl.ly, "text-anchor": pl.anchor, fill: "#E8EDF4", "font-family": "ui-monospace,monospace", "font-size": 10.2, "font-weight": "700", "data-city-label": r.id }, r.name + " " + r.t1 + "/" + r.t2 + "m"));
+    }
+
+    /* Legend inside Fig 1 top-left */
+    svg.appendChild(svgEl("circle", { cx: PLOT.left + 12, cy: PLOT.top + 14, r: 4.5, fill: "#4CB8D4" }));
+    svg.appendChild(svgEl("text", { x: PLOT.left + 22, y: PLOT.top + 17.5, fill: "#9AA6B8", "font-family": "ui-monospace,monospace", "font-size": 10 }, "PASS (Coupled Window)"));
+    svg.appendChild(svgEl("circle", { cx: PLOT.left + 176, cy: PLOT.top + 14, r: 4.5, fill: "#E05A47" }));
+    svg.appendChild(svgEl("text", { x: PLOT.left + 186, y: PLOT.top + 17.5, fill: "#9AA6B8", "font-family": "ui-monospace,monospace", "font-size": 10 }, "HOLD (Plume) / LOCK-IN (Thermal)"));
+
+    /* FIG 2 (Right): 12-City Live Status Strip */
+    svg.appendChild(svgEl("rect", { x: 968, y: 120, width: 604, height: 506, rx: 4, fill: "#10151E", stroke: "#1F2836", "stroke-width": 1 }));
+    svg.appendChild(svgEl("text", { x: 986, y: 141, fill: "#C5A059", "font-family": "ui-monospace,monospace", "font-size": 11.5, "font-weight": "700", "letter-spacing": "1" }, "FIG. 2  12-CITY LIVE BENCHMARK STRIP (H = " + H + " m)"));
+
+    /* Column Headers */
+    var hy = 166;
+    svg.appendChild(svgEl("line", { x1: 984, y1: hy + 6, x2: 1556, y2: hy + 6, stroke: "#2D394C", "stroke-width": 1 }));
+    svg.appendChild(svgEl("text", { x: 986,  y: hy, fill: "#9AA6B8", "font-family": "ui-monospace,monospace", "font-size": 9.8, "font-weight": "700" }, "MARKET"));
+    svg.appendChild(svgEl("text", { x: 1110, y: hy, fill: "#9AA6B8", "font-family": "ui-monospace,monospace", "font-size": 9.8, "font-weight": "700" }, "CODE (t1/t2)"));
+    svg.appendChild(svgEl("text", { x: 1300, y: hy, "text-anchor": "end", fill: "#9AA6B8", "font-family": "ui-monospace,monospace", "font-size": 9.8, "font-weight": "700" }, "T_CELL"));
+    svg.appendChild(svgEl("text", { x: 1396, y: hy, "text-anchor": "end", fill: "#9AA6B8", "font-family": "ui-monospace,monospace", "font-size": 9.8, "font-weight": "700" }, "VS SEALED"));
+    svg.appendChild(svgEl("text", { x: 1474, y: hy, "text-anchor": "end", fill: "#9AA6B8", "font-family": "ui-monospace,monospace", "font-size": 9.8, "font-weight": "700" }, "VS VHF"));
+    svg.appendChild(svgEl("text", { x: 1554, y: hy, "text-anchor": "end", fill: "#9AA6B8", "font-family": "ui-monospace,monospace", "font-size": 9.8, "font-weight": "700" }, "STATUS"));
+
+    for (var j = 0; j < rows.length; j++) {
+      var rw = rows[j];
+      var rowY = 194 + j * 35.5;
+      var stCol = rw.repState === "protected" ? "#4CB8D4" : "#E05A47";
+      if (j % 2 === 1) {
+        svg.appendChild(svgEl("rect", { x: 982, y: rowY - 16, width: 576, height: 32, fill: "rgba(255,255,255,0.02)" }));
+      }
+      svg.appendChild(svgEl("text", { x: 986, y: rowY + 3, fill: "#E8EDF4", "font-family": "ui-monospace,monospace", "font-size": 11, "font-weight": "700" }, rw.name + " (" + rw.country + ")"));
+      svg.appendChild(svgEl("text", { x: 1110, y: rowY + 3, fill: "#9AA6B8", "font-family": "ui-monospace,monospace", "font-size": 10.2 }, ({ DE: "DE MBO", CH: "CH VKF", AT: "AT OIB", SE: "SE BFS", UK: "UK ADB", FR: "FR IGH", NL: "NL Bbl", IT: "IT RTV", BE: "BE KB" }[rw.country] || rw.country) + " (" + rw.t1 + "/" + rw.t2 + "m)"));
+      svg.appendChild(svgEl("text", { x: 1300, y: rowY + 3, "text-anchor": "end", fill: stCol, "font-family": "ui-monospace,monospace", "font-size": 11, "font-weight": "700" }, rw.tCell.toFixed(1) + " C"));
+      svg.appendChild(svgEl("text", { x: 1396, y: rowY + 3, "text-anchor": "end", fill: "#E8EDF4", "font-family": "ui-monospace,monospace", "font-size": 11 }, (rw.yieldPreservedPct >= 0 ? "+" : "") + rw.yieldPreservedPct.toFixed(1) + "%"));
+      svg.appendChild(svgEl("text", { x: 1474, y: rowY + 3, "text-anchor": "end", fill: rw.yieldVsVhf < -0.5 ? "#E05A47" : "#9AA6B8", "font-family": "ui-monospace,monospace", "font-size": 11 }, (rw.yieldVsVhf >= 0 ? "+" : "") + rw.yieldVsVhf.toFixed(1) + "%"));
+      svg.appendChild(svgEl("rect", { x: 1492, y: rowY - 11, width: 64, height: 20, rx: 3, fill: rw.repState === "protected" ? "rgba(76,184,212,0.14)" : "rgba(224,90,71,0.16)", stroke: stCol, "stroke-width": 1 }));
+      svg.appendChild(svgEl("text", { x: 1524, y: rowY + 3, "text-anchor": "middle", fill: stCol, "font-family": "ui-monospace,monospace", "font-size": 9.5, "font-weight": "700" }, rw.assetStatus));
+    }
+
+    /* FIG 3 (Bottom): 30-to-50-Year Envelope vs 7-to-10-Year PV SKU Replacement Timeline */
+    svg.appendChild(svgEl("rect", { x: 84, y: 642, width: 1488, height: 280, rx: 4, fill: "#10151E", stroke: "#1F2836", "stroke-width": 1 }));
+    svg.appendChild(svgEl("text", { x: 102, y: 664, fill: "#C5A059", "font-family": "ui-monospace,monospace", "font-size": 11.5, "font-weight": "700", "letter-spacing": "1" }, "FIG. 3  30-TO-50-YEAR BUILDING ENVELOPE HORIZON VS 7-TO-10-YEAR PV MODULE SKU TURNOVER (3 TO 5 REPLACEMENT CYCLES)"));
+
+    var TL = { left: 112, right: 1090, yEnv: 706, ySku: 766 };
+    var TW = TL.right - TL.left;
+    function xFromYr(yr) { return TL.left + (yr / 50) * TW; }
+
+    /* Envelope Life Bar (0..50 yr) */
+    svg.appendChild(svgEl("rect", { x: TL.left, y: TL.yEnv, width: TW, height: 26, rx: 3, fill: "rgba(197,160,89,0.16)", stroke: "#C5A059", "stroke-width": 1.2 }));
+    svg.appendChild(svgEl("text", { x: TL.left + 12, y: TL.yEnv + 17, fill: "#E8EDF4", "font-family": "ui-monospace,monospace", "font-size": 11, "font-weight": "700" }, "COMMERCIAL FACADE STRUCTURAL ENVELOPE LIFE (30 TO 50 YEARS)"));
+
+    /* PV SKU Turnover Cycles (Yr 0..50) */
+    var skuCycles = [
+      { s: 0, e: 8, lbl: "SKU Gen 1 (Yr 0-8)" },
+      { s: 8, e: 16, lbl: "SKU Gen 2 (Yr 8-16)" },
+      { s: 16, e: 25, lbl: "SKU Gen 3 (Yr 16-25)" },
+      { s: 25, e: 35, lbl: "SKU Gen 4 (Yr 25-35)" },
+      { s: 35, e: 50, lbl: "SKU Gen 5 (Yr 35-50)" }
+    ];
+    var passCount = 0;
+    for (var k = 0; k < rows.length; k++) { if (rows[k].repState === "protected") passCount++; }
+    var overallCol = passCount === 12 ? "#4CB8D4" : (passCount === 0 ? "#E05A47" : "#C5A059");
+
+    for (var sc = 0; sc < skuCycles.length; sc++) {
+      var cyc = skuCycles[sc];
+      var sx1 = xFromYr(cyc.s);
+      var sx2 = xFromYr(cyc.e);
+      svg.appendChild(svgEl("rect", { x: sx1 + 2, y: TL.ySku, width: (sx2 - sx1) - 4, height: 28, rx: 3, fill: passCount === 12 ? "rgba(76,184,212,0.14)" : "rgba(224,90,71,0.14)", stroke: overallCol, "stroke-width": 1.1 }));
+      svg.appendChild(svgEl("text", { x: (sx1 + sx2) / 2, y: TL.ySku + 18, "text-anchor": "middle", fill: "#E8EDF4", "font-family": "ui-monospace,monospace", "font-size": 10.2 }, cyc.lbl));
+    }
+
+    /* Year Ticks */
+    var yrTicks = [0, 8, 16, 25, 30, 35, 50];
+    for (var yt = 0; yt < yrTicks.length; yt++) {
+      var yx = xFromYr(yrTicks[yt]);
+      svg.appendChild(svgEl("line", { x1: yx, y1: 808, x2: yx, y2: 816, stroke: "#6C788B", "stroke-width": 1 }));
+      svg.appendChild(svgEl("text", { x: yx, y: 830, "text-anchor": "middle", fill: "#9AA6B8", "font-family": "ui-monospace,monospace", "font-size": 10.5 }, "Yr " + yrTicks[yt]));
+    }
+
+    /* Bottom Note under Timeline */
+    svg.appendChild(svgEl("text", { x: TL.left, y: 862, fill: "#9AA6B8", "font-family": "ui-monospace,monospace", "font-size": 11 }, "Coupled Insight: A 30-to-50-year commercial facade spans 3 to 5 PV module SKU discontinuations. Non-replaceable sealed"));
+    svg.appendChild(svgEl("text", { x: TL.left, y: 880, fill: "#9AA6B8", "font-family": "ui-monospace,monospace", "font-size": 11 }, "laminates strand the envelope at the first mid-life replacement event unless bays accept third-party IEC 61215 / IEC 61730 modules."));
+
+    /* Right Status Box in Fig. 3 (Single Source of Truth) */
+    var repHead, repLine1, repLine2, repBadge;
+    if (passCount === 12) {
+      if (state.mode === "compartmentalised") {
+        repBadge = "PROTECTED (12/12)";
+        repHead = "MULTI-MANUFACTURER REPLACEABILITY";
+        repLine1 = "Compartmentalised DIN 18516-1 VHF bays preserve";
+        repLine2 = "third-party IEC 61215 / IEC 61730 bay replacement.";
+      } else {
+        repBadge = "PASS BELOW INDEX STEP (12/12)";
+        repHead = "BELOW THE INDEX HEIGHT STEP";
+        repLine1 = "Open rear ventilation cools all 12 markets below the Index height step;";
+        repLine2 = "compartmentalised DIN 18516-1 VHF is the Index comparison above the Index height step.";
+      }
+    } else if (state.mode === "sealed") {
+      repBadge = "LOCK-IN (0/12 PASS)";
+      repHead = "SINGLE-VENDOR LOCK-IN EXPOSURE";
+      repLine1 = "Sealed air gap traps heat (T_cell > 60 C) and";
+      repLine2 = "strands bays when original PV SKUs discontinue.";
+    } else {
+      repBadge = "HOLD (" + passCount + "/12 PASS)";
+      repHead = "PLUME FIRE-BREAK GOVERNANCE HOLD";
+      repLine1 = (12 - passCount) + " of 12 markets are above the Index height step at H = " + H + " m;";
+      repLine2 = "open vertical chimney requires compartmentalisation.";
+    }
+    svg.appendChild(svgEl("rect", { x: 1122, y: 696, width: 426, height: 196, rx: 4, fill: "#0A0D12", stroke: overallCol, "stroke-width": 1.4 }));
+    svg.appendChild(svgEl("text", { x: 1140, y: 724, fill: overallCol, "font-family": "ui-monospace,monospace", "font-size": 12, "font-weight": "700", "letter-spacing": "1" }, repBadge));
+    svg.appendChild(svgEl("text", { x: 1140, y: 754, fill: "#E8EDF4", "font-family": "-apple-system,Segoe UI,Roboto,sans-serif", "font-size": 15, "font-weight": "700" }, repHead));
+    svg.appendChild(svgEl("text", { x: 1140, y: 782, fill: "#9AA6B8", "font-family": "ui-monospace,monospace", "font-size": 11.2 }, repLine1));
+    svg.appendChild(svgEl("text", { x: 1140, y: 800, fill: "#9AA6B8", "font-family": "ui-monospace,monospace", "font-size": 11.2 }, repLine2));
+    svg.appendChild(svgEl("line", { x1: 1140, y1: 822, x2: 1530, y2: 822, stroke: "#1F2836", "stroke-width": 1 }));
+    svg.appendChild(svgEl("text", { x: 1140, y: 846, fill: "#C5A059", "font-family": "ui-monospace,monospace", "font-size": 10.5 }, "Paid B2B consulting (§ 14 BGB)"));
+    svg.appendChild(svgEl("text", { x: 1140, y: 866, fill: "#9AA6B8", "font-family": "ui-monospace,monospace", "font-size": 9.4, "data-fig3-phase0": "1" }, "Fixed-fee scope on direct request | www.tabernair.com/bipv-index"));
+
+    /* Bottom Plate Honesty Disclaimer & Attribution */
+    svg.appendChild(svgEl("line", { x1: 84, y1: 940, x2: 1572, y2: 940, stroke: "#1F2836", "stroke-width": 1 }));
+    svg.appendChild(svgEl("text", { x: 84, y: 960, fill: "#9AA6B8", "font-family": "ui-monospace,monospace", "font-size": 10.2 }, "PRE-TEST HONESTY DISCLAIMER: Open nondimensional pre-test modelling (1D coupled physics, not physical test data). Tabernair UG has no physical build and no physical test results yet."));
+    svg.appendChild(svgEl("text", { x: 1572, y: 978, "text-anchor": "end", fill: "#C5A059", "font-family": "ui-monospace,monospace", "font-size": 10.5 }, "Dr Martin Stephen | Tabernair UG (haftungsbeschränkt), Erlangen | https://www.tabernair.com/bipv-index"));
+  }
+
+  function renderTable(rows) {
+    var tbody = document.getElementById("benchmark-tbody");
+    clearNode(tbody);
+
+    var sorted = rows.slice().sort(function(a, b) {
+      var av = a[state.sortKey];
+      var bv = b[state.sortKey];
+      var cmp = 0;
+      if (typeof av === "number" && typeof bv === "number") {
+        cmp = av - bv;
+      } else {
+        cmp = String(av).localeCompare(String(bv));
+      }
+      return state.sortDir === "asc" ? cmp : -cmp;
+    });
+
+    for (var i = 0; i < sorted.length; i++) {
+      var r = sorted[i];
+      var tr = document.createElement("tr");
+
+      var tdName = document.createElement("td");
+      tdName.className = "mono";
+      tdName.textContent = r.label;
+      tr.appendChild(tdName);
+
+      var tdCode = document.createElement("td");
+      tdCode.textContent = r.codeShort;
+      tr.appendChild(tdCode);
+
+      var tdG = document.createElement("td");
+      tdG.className = "num";
+      tdG.textContent = String(r.G);
+      tr.appendChild(tdG);
+
+      var tdT = document.createElement("td");
+      tdT.className = "num";
+      tdT.textContent = r.t1 + " / " + r.t2 + " m";
+      tr.appendChild(tdT);
+
+      var tdReg = document.createElement("td");
+      tdReg.className = "mono";
+      tdReg.textContent = r.gkLabel;
+      tr.appendChild(tdReg);
+
+      var tdTc = document.createElement("td");
+      tdTc.className = "num";
+      tdTc.textContent = r.tCell.toFixed(1) + " C";
+      tr.appendChild(tdTc);
+
+      var tdYs = document.createElement("td");
+      tdYs.className = "num";
+      tdYs.textContent = (r.yieldPreservedPct >= 0 ? "+" : "") + r.yieldPreservedPct.toFixed(2) + "%";
+      tr.appendChild(tdYs);
+
+      var tdYv = document.createElement("td");
+      tdYv.className = "num";
+      tdYv.textContent = (r.yieldVsVhf >= 0 ? "+" : "") + r.yieldVsVhf.toFixed(2) + "%";
+      tr.appendChild(tdYv);
+
+      var tdRa = document.createElement("td");
+      tdRa.className = "num";
+      tdRa.textContent = r.raDisplay;
+      tr.appendChild(tdRa);
+
+      var tdSt = document.createElement("td");
+      var badge = document.createElement("span");
+      badge.className = "badge " + (r.repState === "protected" ? "badge-pass" : "badge-hold");
+      badge.textContent = r.assetStatus;
+      tdSt.appendChild(badge);
+      tr.appendChild(tdSt);
+
+      tbody.appendChild(tr);
+    }
+  }
+
+  function updateKPIs(rows) {
+    var mode = MODES[state.mode];
+    var passCount = 0;
+    var sumTc = 0;
+    var minTc = 999;
+    var maxTc = -999;
+    var sumYield = 0;
+    var sumVsVhf = 0;
+
+    for (var i = 0; i < rows.length; i++) {
+      var r = rows[i];
+      if (r.repState === "protected") passCount++;
+      sumTc += r.tCell;
+      if (r.tCell < minTc) minTc = r.tCell;
+      if (r.tCell > maxTc) maxTc = r.tCell;
+      sumYield += r.yieldPreservedPct;
+      sumVsVhf += r.yieldVsVhf;
+    }
+
+    var meanTc = sumTc / rows.length;
+    var meanYield = sumYield / rows.length;
+    var meanVsVhf = sumVsVhf / rows.length;
+
+    var cardPass = document.getElementById("kpi-card-pass");
+    cardPass.className = "kpi-card " + (passCount === 12 ? "cyan" : (passCount === 0 ? "ember" : ""));
+    document.getElementById("kpi-pass").textContent = passCount + " / 12";
+    document.getElementById("kpi-pass-sub").textContent = "Height " + state.H + " m | " + mode.short + " | 9 statutory regimes";
+
+    var cardTc = document.getElementById("kpi-card-tcell");
+    var isHot = state.mode === "sealed" || meanTc >= 65.0;
+    cardTc.className = "kpi-card " + (isHot ? "ember" : "cyan");
+    document.getElementById("kpi-tcell").textContent = meanTc.toFixed(1) + " C";
+    document.getElementById("kpi-tcell-sub").textContent =
+      "Range " + minTc.toFixed(1) + " to " + maxTc.toFixed(1) + " C | " +
+      (state.mode === "compartmentalised" ? "vs fully sealed (Psi_v = 0)" : "vs Compartmentalised VHF (Psi_v = 0.62)");
+
+    var cardYield = document.getElementById("kpi-card-yield");
+    if (state.mode === "compartmentalised") {
+      cardYield.className = "kpi-card cyan";
+      document.getElementById("kpi-yield-label").textContent = "Mean Yield Delta vs Fully Sealed";
+      document.getElementById("kpi-yield").textContent = "+" + meanYield.toFixed(1) + "%";
+      document.getElementById("kpi-yield-sub").textContent = "Peak c-Si (-0.38%/K) vs Psi_v = 0";
+    } else {
+      var isTax = meanVsVhf < -0.5;
+      cardYield.className = "kpi-card " + (isTax ? "ember" : "cyan");
+      document.getElementById("kpi-yield-label").textContent = isTax ? "Mean Yield Tax vs Compartmentalised VHF" : "Mean Yield Delta vs Compartmentalised VHF";
+      document.getElementById("kpi-yield").textContent = (meanVsVhf >= 0 ? "+" : "") + meanVsVhf.toFixed(1) + "%";
+      document.getElementById("kpi-yield-sub").textContent = "Relative to DIN 18516-1 VHF (Psi_v = 0.62)";
+    }
+
+    var cardRep = document.getElementById("kpi-card-rep");
+    if (passCount === 12) {
+      cardRep.className = "kpi-card cyan";
+      if (state.mode === "compartmentalised") {
+        document.getElementById("kpi-rep").textContent = "PROTECTED";
+        document.getElementById("kpi-rep-sub").textContent = "3 to 5 PV SKU cycles | Multi-manufacturer bays";
+      } else {
+        document.getElementById("kpi-rep").textContent = "PASS (< Index step)";
+        document.getElementById("kpi-rep-sub").textContent = "Below the Index height step in 12/12 markets | VHF required above it";
+      }
+    } else if (state.mode === "sealed") {
+      cardRep.className = "kpi-card ember";
+      document.getElementById("kpi-rep").textContent = "LOCK-IN";
+      document.getElementById("kpi-rep-sub").textContent = "3 to 5 PV SKU cycles | Single-vendor stranded risk";
+    } else {
+      cardRep.className = "kpi-card ember";
+      document.getElementById("kpi-rep").textContent = "HOLD (" + (12 - passCount) + "/12)";
+      document.getElementById("kpi-rep-sub").textContent = (12 - passCount) + " markets above the Index height step at " + state.H + " m";
+    }
+  }
+
+  function updateUI() {
+    document.getElementById("val-height").textContent = state.H + " m";
+    document.getElementById("input-height").value = String(state.H);
+    document.getElementById("val-mode-psi").textContent = "Psi_v = " + MODES[state.mode].v.toFixed(2);
+
+    var pBtns = document.querySelectorAll(".preset-btn");
+    for (var i = 0; i < pBtns.length; i++) {
+      var bh = parseInt(pBtns[i].getAttribute("data-h"), 10);
+      pBtns[i].className = "preset-btn" + (bh === state.H ? " active" : "");
+    }
+    var mBtns = document.querySelectorAll(".mode-btn");
+    for (var j = 0; j < mBtns.length; j++) {
+      var bm = mBtns[j].getAttribute("data-mode");
+      var isAct = bm === state.mode;
+      var emberCls = isAct && bm !== "compartmentalised" ? " mode-ember" : "";
+      mBtns[j].className = "mode-btn" + (isAct ? " active" + emberCls : "");
+    }
+
+    var rows = computeRows(state.H, state.mode);
+    updateKPIs(rows);
+    renderPlateSvg(rows);
+    renderTable(rows);
+  }
+
+  function showToast(msg, isError) {
+    var el = document.getElementById("export-toast");
+    el.textContent = msg;
+    el.className = "toast-msg " + (isError ? "err" : "ok");
+  }
+
+  function csvEscape(val) {
+    var s = String(val);
+    if (s.indexOf(",") !== -1 || s.indexOf('"') !== -1 || s.indexOf("\n") !== -1) {
+      return '"' + s.replace(/"/g, '""') + '"';
+    }
+    return s;
+  }
+
+  function buildCsvText(heightOverride) {
+    var H = typeof heightOverride === "number" ? heightOverride : state.H;
+    var lines = [
+      "# The Open European BIPV Failure & Replacement Index (2026 Edition)",
+      "# Author: Dr Martin Stephen | Tabernair UG (haftungsbeschränkt), Erlangen, Germany | https://www.tabernair.com/bipv-index",
+      "# PRE-TEST HONESTY DISCLAIMER: Open nondimensional pre-test modelling (1D coupled physics, T_amb = 25.0 C STC reference, c-Si gamma = -0.38%/K), not physical test data. Tabernair UG has no physical build and no physical test results yet.",
+      "# PARAMETRIC INPUT ASSUMPTIONS (ASSUMPTION): peak_poa_G_Wm2 (740-920 W/m2), 7-to-10-year PV SKU turnover, and 30-to-50-year commercial envelope horizons are ILLUSTRATIVE PARAMETRIC ASSUMPTIONS (NOT EMPIRICAL FIELD DATA).",
+      "# Reference Building Height H (m): " + H + " | Modes: Sealed (Psi_v=0.12), Open Chimney (Psi_v=0.95), Compartmentalised DIN 18516-1 VHF (Psi_v=0.62)",
+      "city,country,statutory_code,peak_poa_G_Wm2,t1_m,t2_m,height_H_m,active_statutory_regime,architecture_mode,psi_v,t_sealed_C,t_cell_C,delta_T_vs_sealed_C,yield_delta_vs_sealed_pct,yield_delta_vs_vhf_pct,stack_Ra_H,operating_zone,asset_status,replaceability_state"
+    ];
+    var modeIds = ["sealed", "chimney", "compartmentalised"];
+    for (var m = 0; m < modeIds.length; m++) {
+      var rows = computeRows(H, modeIds[m]);
+      for (var i = 0; i < rows.length; i++) {
+        var r = rows[i];
+        lines.push([
+          r.name, r.country, r.codeShort, r.G, r.t1, r.t2, H, r.gkLabel,
+          MODES[modeIds[m]].name, MODES[modeIds[m]].v.toFixed(2),
+          r.tSealed.toFixed(2), r.tCell.toFixed(2), r.deltaT.toFixed(2),
+          r.yieldPreservedPct.toFixed(2), r.yieldVsVhf.toFixed(2),
+          r.raDisplay, r.zone, r.assetStatus, r.repState
+        ].map(csvEscape).join(","));
+      }
+    }
+    return lines.join("\n") + "\n";
+  }
+
+  function exportCsv() {
+    try {
+      var csv = buildCsvText(state.H);
+      var blob = new Blob([csv], { type: "text/csv;charset=utf-8" });
+      var url = URL.createObjectURL(blob);
+      var fname = "tabernair_european_bipv_index_2026.csv";
+      var a = document.createElement("a");
+      a.href = url;
+      a.download = fname;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      setTimeout(function() { URL.revokeObjectURL(url); }, 1000);
+      window.__lastExportedCsv = { filename: fname, length: csv.length, content: csv };
+      showToast("Exported 12-city x 3-mode CSV: " + fname, false);
+    } catch (err) {
+      showToast("CSV export failed: " + (err && err.message ? err.message : "unknown error"), true);
+    }
+  }
+
+  function exportPlatePng() {
+    try {
+      var svg = document.getElementById("bipv-index-plate-svg");
+      var serializer = new XMLSerializer();
+      var source = serializer.serializeToString(svg);
+      if (source.indexOf("xmlns=") === -1) {
+        source = source.replace("<svg", '<svg xmlns="http://www.w3.org/2000/svg"');
+      }
+      var blob = new Blob([source], { type: "image/svg+xml;charset=utf-8" });
+      var url = URL.createObjectURL(blob);
+      var img = new Image();
+      img.onload = function() {
+        try {
+          var canvas = document.createElement("canvas");
+          canvas.width = 1600;
+          canvas.height = 1000;
+          var ctx = canvas.getContext("2d");
+          ctx.fillStyle = "#0A0D12";
+          ctx.fillRect(0, 0, 1600, 1000);
+          ctx.drawImage(img, 0, 0, 1600, 1000);
+          URL.revokeObjectURL(url);
+          var dataUrl = canvas.toDataURL("image/png");
+          var fname = "bipv_index_plate_1600x1000.png";
+          var a = document.createElement("a");
+          a.href = dataUrl;
+          a.download = fname;
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          window.__lastExportedPng = { filename: fname, length: dataUrl.length, dataUrl: dataUrl };
+          showToast("Exported 1600x1000 Architectural PNG: " + fname, false);
+        } catch (err) {
+          URL.revokeObjectURL(url);
+          showToast("PNG export blocked by browser security policy.", true);
+        }
+      };
+      img.onerror = function() {
+        URL.revokeObjectURL(url);
+        showToast("Unable to rasterize PLATE 04 SVG to PNG.", true);
+      };
+      img.src = url;
+    } catch (e) {
+      showToast("PNG export failed: " + (e && e.message ? e.message : "unknown error"), true);
+    }
+  }
+
+  /* Event Bindings */
+  document.getElementById("input-height").addEventListener("input", function(e) {
+    state.H = parseInt(e.target.value, 10);
+    updateUI();
+  });
+
+  var pBtns = document.querySelectorAll(".preset-btn");
+  for (var i = 0; i < pBtns.length; i++) {
+    pBtns[i].addEventListener("click", function() {
+      state.H = parseInt(this.getAttribute("data-h"), 10);
+      updateUI();
+    });
+  }
+
+  var mBtns = document.querySelectorAll(".mode-btn");
+  for (var j = 0; j < mBtns.length; j++) {
+    mBtns[j].addEventListener("click", function() {
+      state.mode = this.getAttribute("data-mode");
+      updateUI();
+    });
+  }
+
+  var ths = document.querySelectorAll("#benchmark-table thead th");
+  for (var t = 0; t < ths.length; t++) {
+    ths[t].addEventListener("click", function() {
+      var key = this.getAttribute("data-sort");
+      if (state.sortKey === key) {
+        state.sortDir = state.sortDir === "asc" ? "desc" : "asc";
+      } else {
+        state.sortKey = key;
+        state.sortDir = "asc";
+      }
+      updateUI();
+    });
+  }
+
+  document.getElementById("btn-export-png").addEventListener("click", exportPlatePng);
+  document.getElementById("btn-export-csv").addEventListener("click", exportCsv);
+
+  /* Expose helpers for automated QA and parity verification */
+  window.__tabernairBipvIndex = {
+    CITIES: CITIES,
+    MODES: MODES,
+    calcPhysics: calcPhysics,
+    computeRows: computeRows,
+    buildCsvText: buildCsvText,
+    getState: function() { return state; },
+    setState: function(next) {
+      if (next && typeof next.H === "number") state.H = next.H;
+      if (next && next.mode && MODES[next.mode]) state.mode = next.mode;
+      updateUI();
+    }
+  };
+
+  updateUI();
+})();
+</script>
+</body>
+</html>

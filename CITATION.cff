@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it using the Zenodo DOI below."
+title: "The Open European BIPV Failure & Replacement Index (2026 Edition)"
+type: dataset
+authors:
+  - family-names: Stephen
+    given-names: Martin
+    orcid: "https://orcid.org/0009-0001-2059-9597"
+    affiliation: "Tabernair UG (haftungsbeschränkt), Erlangen, Germany"
+version: "1.4"
+date-released: "2026-12-25"
+doi: "10.5281/zenodo.25623510"
+url: "https://zenodo.org/records/25623510"
+license: CC-BY-4.0
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25623510"
+    description: "Canonical version DOI on Zenodo"
+  - type: doi
+    value: "10.5281/zenodo.25574566"
+    description: "Concept DOI (all versions) on Zenodo"
+keywords:
+  - "BIPV"
+  - "building-integrated photovoltaics"
+  - "ventilated rainscreen facade"
+  - "DIN 18516-1 VHF"
+  - "facade fire safety"
+  - "European building codes"
+  - "thermal yield"
+  - "facade replacement"
+  - "open dataset"
+  - "Tabernair"
